@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Regenerate docs/software/module_catalog_<cluster>.tsv from a cluster's modulefiles.
+"""Update one cluster's modules in docs/software/software_modules.json from its modulefiles.
 
 Run this on the cluster (it needs read access to the modulefile tree), then
-commit the updated TSV. The "Software Module Catalog" page is rendered from the TSV at
-build time by hooks/module_catalog.py, so no access to /software is needed
-when the docs are built.
+commit the updated JSON. The "Software Module Catalog" pages are rendered from
+the JSON at build time by hooks/module_catalog.py, so no access to /software is
+needed when the docs are built.
 
     python3 scripts/update_module_catalog.py --cluster midway3
     python3 scripts/update_module_catalog.py --cluster midway2 --modulepath /software/modulefiles2
@@ -15,15 +15,22 @@ PyYAML is used if available; otherwise a simple line-based parser reads the
 For every module (top-level directory under --modulepath) the script collects:
   * the versions, i.e. what `module avail` shows: every file below the module
     directory that starts with the "#%Module" magic cookie
-  * the default version from .version (if present)
+  * the default version from .version (if present, else the newest version)
   * description and url from the .yaml next to the default (or newest) version
   * the union of the `tags:` from all versions' .yaml files
 then applies the corrections for this cluster in scripts/module_catalog_overrides.json
 (for .yaml files with wrong metadata that cannot be fixed right away).
 
-Output format: one module per line, tab-separated, sorted by name:
-    module  versions  default  tags  url  description
-versions and tags are separated by ";". Lines starting with "#" are comments.
+The JSON holds both clusters. Each package has an id, a display name, a tier
+("list" or "full") and one entry per cluster it is installed on:
+    "clusters": {"<cluster>": {"module", "versions", "default",
+                               "description", "url", "tags"}}
+"full" packages also carry hand-curated fields (summary, fields, features,
+docs, how_to_run, review, notes). Only the --cluster entries are rewritten:
+the other cluster and all curated fields are kept as they are. A module is
+matched to a package by its module name on this cluster, else by package id;
+new modules are added as "list" packages, and modules that are gone are
+removed from this cluster (a "list" package left on no cluster is dropped).
 """
 
 import argparse
@@ -39,9 +46,8 @@ except ImportError:  # e.g. an older system Python without PyYAML
     yaml = None
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUTPUT_TEMPLATE = os.path.join(HERE, "..", "docs", "software", "module_catalog_{}.tsv")
+DEFAULT_OUTPUT = os.path.join(HERE, "..", "docs", "software", "software_modules.json")
 DEFAULT_OVERRIDES = os.path.join(HERE, "module_catalog_overrides.json")
-COLUMNS = ["module", "versions", "default", "tags", "url", "description"]
 
 
 def natural_key(s):
@@ -74,10 +80,11 @@ def read_default(moddir):
     path = os.path.join(moddir, ".version")
     try:
         with open(path) as f:
-            m = re.search(r'ModulesVersion\s+"?([^"\s]+)"?', f.read())
-            return m.group(1) if m else ""
+            lines = [l for l in f if not l.lstrip().startswith("#")]  # skip commented-out defaults
     except OSError:
         return ""
+    found = re.findall(r'ModulesVersion\s+"?([^"\s]+)"?', "".join(lines))
+    return found[-1] if found else ""
 
 
 def read_hidden(moddir, name):
@@ -164,7 +171,7 @@ def as_list(value):
 
 
 def clean(text):
-    """Collapse whitespace so a value fits on one TSV line."""
+    """Collapse whitespace into single spaces."""
     if text is None:
         return ""
     return " ".join(str(text).split())
@@ -213,9 +220,9 @@ def collect(modulepath):
 
         entries.append({
             "module": name,
-            "versions": ";".join(versions),
-            "default": default,
-            "tags": ";".join(t.replace(";", ",") for t in tags),
+            "versions": versions,
+            "default": default or versions[-1],  # what `module load <name>` loads
+            "tags": tags,
             "url": url,
             "description": description,
         })
@@ -237,7 +244,7 @@ def apply_overrides(entries, path, cluster):
         changed = False
         for field, value in fields.items():
             if field == "tags":
-                value = ";".join(clean(t).lower().replace(";", ",") for t in as_list(value))
+                value = [clean(t).lower() for t in as_list(value)]
             elif field in ("description", "url"):
                 value = clean(value)
             else:
@@ -251,29 +258,88 @@ def apply_overrides(entries, path, cluster):
                   file=sys.stderr)
 
 
+def merge(catalog, entries, cluster, label, exported):
+    """Replace the `cluster` entries of the packages in `catalog` with `entries`."""
+    clusters = catalog.setdefault("clusters", [])
+    info = next((c for c in clusters if c.get("id") == cluster), None)
+    if info is None:
+        info = {"id": cluster, "label": label or cluster.capitalize(), "sample": False}
+        clusters.append(info)
+    elif label:
+        info["label"] = label
+    info["exported"] = exported
+
+    packages = catalog.setdefault("packages", [])
+    by_module = {p["clusters"][cluster]["module"]: p
+                 for p in packages if cluster in p.get("clusters", {})}
+    by_id = {p["id"]: p for p in packages}
+    found = set()
+    added, removed = [], []
+    for e in entries:
+        name = e["module"]
+        pkg = by_module.get(name)
+        if pkg is None:
+            pkg = by_id.get(name)
+            if pkg is not None and (cluster in pkg["clusters"] or id(pkg) in found):
+                pkg = None  # id taken by a package with another module on this cluster
+        if pkg is None:
+            pid = name if name not in by_id else f"{name}-{cluster}"
+            pkg = {"id": pid, "tier": "list", "clusters": {}, "name": name}
+            packages.append(pkg)
+            by_id[pid] = pkg
+            added.append(name)
+        found.add(id(pkg))
+        pkg["clusters"][cluster] = {k: e[k] for k in
+                                    ("module", "versions", "default", "description", "url", "tags")}
+
+    for pkg in list(packages):
+        if cluster in pkg.get("clusters", {}) and id(pkg) not in found:
+            removed.append(pkg["clusters"].pop(cluster)["module"])
+            if not pkg["clusters"]:
+                if pkg.get("tier") == "list":
+                    packages.remove(pkg)
+                else:
+                    print(f"warning: '{pkg['id']}' has curated content but is no longer "
+                          "installed on any cluster; remove it by hand if it is gone for good",
+                          file=sys.stderr)
+    packages.sort(key=lambda p: natural_key(p["id"]))
+    return added, removed
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     p.add_argument("--modulepath", default="/software/modulefiles")
     p.add_argument("--cluster", required=True, help="cluster name, e.g. midway3 or midway2")
-    p.add_argument("-o", "--output", help="default: docs/software/module_catalog_<cluster>.tsv")
+    p.add_argument("--label", help="cluster name shown on the pages (default: kept, or e.g. Midway3)")
+    p.add_argument("-o", "--output", default=DEFAULT_OUTPUT,
+                   help="catalog JSON to update in place (default: %(default)s)")
     p.add_argument("--overrides", default=DEFAULT_OVERRIDES,
                    help="JSON file with metadata corrections (default: %(default)s)")
     args = p.parse_args()
     args.cluster = args.cluster.lower()
-    args.output = args.output or OUTPUT_TEMPLATE.format(args.cluster)
 
     entries = collect(args.modulepath)
     apply_overrides(entries, args.overrides, args.cluster)
-    today = datetime.date.today().isoformat()
-    with open(args.output, "w") as f:
-        f.write(f"# Generated by scripts/update_module_catalog.py from {args.cluster}:{args.modulepath} on {today}\n")
-        f.write("# Do not edit by hand; rerun the script on the cluster and commit the result.\n")
-        f.write("#" + "\t".join(COLUMNS) + "\n")
-        for e in entries:
-            f.write("\t".join(e[c].replace("\t", " ") for c in COLUMNS) + "\n")
+
+    catalog = {}
+    if os.path.isfile(args.output):
+        with open(args.output, encoding="utf-8") as f:
+            catalog = json.load(f)
+    exported = datetime.datetime.now().replace(microsecond=0).isoformat()
+    added, removed = merge(catalog, entries, args.cluster, args.label, exported)
+
+    tmp = args.output + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(catalog, f, indent=1, ensure_ascii=False)
+        f.write("\n")
+    os.replace(tmp, args.output)
 
     untagged = sum(1 for e in entries if not e["tags"])
-    print(f"Wrote {len(entries)} modules ({untagged} without tags) to {os.path.normpath(args.output)}")
+    print(f"Wrote {len(entries)} {args.cluster} modules ({untagged} without tags) "
+          f"to {os.path.normpath(args.output)}")
+    for what, names in (("added", added), ("removed", removed)):
+        if names:
+            print(f"  {what} {len(names)}: {', '.join(names)}")
 
 
 if __name__ == "__main__":

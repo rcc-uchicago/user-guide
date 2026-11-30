@@ -8,9 +8,13 @@
   "midway3": {
     "apptainer": {"url": "https://apptainer.org/"},
     "lumerical": {"url": "https://www.lumerical.com"},
-    "openmm": {"url": "https://openmm.org/"}
+    "openfoam": {"url": "http://openfoam.com/"},
+    "openmm": {"url": "https://openmm.org/"},
+    "visit": {"url": "https://visit-dav.github.io/visit-website/index.html"}
   },
   "midway2": {
+    "paraview": {"url": "https://www.paraview.org"},
+    "vtk": {"url": "https://www.vtk.org"},
     "caffe": {
       "description": "Caffe is a deep learning framework made with expression, speed, and modularity in mind.",
       "url": "https://caffe.berkeleyvision.org/",

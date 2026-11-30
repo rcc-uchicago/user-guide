@@ -1,17 +1,19 @@
 """MkDocs hook: render the Midway3 software module catalog.
 
 A page containing the marker  <!-- MODULE_CATALOG cluster -->  gets it replaced
-by tables of modules grouped by category, built from
-docs/software/module_catalog_<cluster>.tsv (e.g. module_catalog_midway3.tsv),
-which is generated with scripts/update_module_catalog.py on that cluster.
-<!-- MODULE_CATALOG_DATE --> on the same page is replaced by the generation date.
+by tables of that cluster's modules grouped by category, built from
+docs/software/software_modules.json, which is updated for each cluster with
+scripts/update_module_catalog.py on that cluster.
+<!-- MODULE_CATALOG_DATE --> on the same page is replaced by the export date.
 
-The yaml `tags:` of the modules are free-form, so CATEGORIES below maps the raw
-tags onto a curated set of categories. A module is listed under every category
+The curated summary/docs of a package take precedence over the description/url
+from the modulefile .yaml. The yaml `tags:` are free-form, so CATEGORIES below
+maps the raw tags (and the curated `fields`) onto a curated set of categories. A module is listed under every category
 that one of its tags maps to; modules with no mapped tag go under "Other".
 Unmapped tags are reported when running `mkdocs build -v`.
 """
 
+import json
 import logging
 import os
 import re
@@ -20,7 +22,7 @@ log = logging.getLogger("mkdocs.hooks.module_catalog")
 
 MARKER = re.compile(r"<!--\s*MODULE_CATALOG\s+([\w-]+)\s*-->")
 DATE_MARKER = "<!-- MODULE_CATALOG_DATE -->"
-CATALOG = os.path.join("software", "module_catalog_{}.tsv")  # relative to docs_dir
+CATALOG = os.path.join("software", "software_modules.json")  # relative to docs_dir
 OTHER = "Other"
 
 # Category -> raw tags (lowercase) that map onto it. Order = order on the page.
@@ -42,7 +44,7 @@ CATEGORIES = {
         "quantum computing", "photonic", "electronics simulation em", "geodynamics",
     ],
     "Earth & Climate Science": [
-        "climate", "atmosphere", "ocean", "land", "sea-ice", "glaciology", "geophysics",
+        "climate & weather", "climate", "atmosphere", "ocean", "land", "sea-ice", "glaciology", "geophysics",
         "earth-system-model", "cesm", "wrf", "waccm", "waccm-ma", "f19_g17", "f2000climo",
         "bw1850", "bwma1850", "earth science", "geoscience", "weather", "forecast", "middle-atmosphere",
         "cam6", "cesm2", "bgc", "fcase",
@@ -51,11 +53,11 @@ CATEGORIES = {
         "geospatial", "gis", "satellite", "raster", "vector", "geocoding", "spatial",
     ],
     "Engineering & Simulation": [
-        "simulation", "multiphysics", "finite element", "fea", "cfd", "cad", "mesh",
+        "engineering", "simulation", "multiphysics", "finite element", "fea", "cfd", "cad", "mesh",
         "geometry", "modeling",
     ],
     "Imaging & Microscopy": [
-        "image processing", "image-processing", "image", "bioimaging", "microscopy",
+        "neuroimaging", "image processing", "image-processing", "image", "bioimaging", "microscopy",
         "smlm", "medical imaging", "neuroscience", "cryo-em", "cryo-et", "cryoet",
         "tomography", "particle-picking", "computer vision", "point-cloud", "image analysis", "image progressing", "image reconstruction", "imaging", "medical",
         "medicine",
@@ -75,7 +77,7 @@ CATEGORIES = {
         "differentiation", "differential solvers", "graphs", "economics",
     ],
     "Data & Databases": [
-        "data", "database", "rdbms", "data analysis", "data analytics", "data processing",
+        "data science", "data", "database", "rdbms", "data analysis", "data analytics", "data processing",
         "parquet", "tiledb", "array", "io", "compression", "linguistics", "postgres", "json", "parser",
         "parallel-io", "text-processing",
     ],
@@ -92,7 +94,7 @@ CATEGORIES = {
         "systems research",
     ],
     "Development Tools & Libraries": [
-        "development", "library", "build-tools", "build", "version control", "testing",
+        "development tools", "development", "library", "build-tools", "build", "version control", "testing",
         "profiling", "tracing", "performance analysis", "memory check", "postmortem",
         "package-manager", "package management", "conda", "container", "reproducibility",
         "environment", "docs", "documentation", "reference", "typesetting", "text editor",
@@ -117,27 +119,27 @@ CATEGORIES = {
 TAG_TO_CATEGORY = {tag: cat for cat, tags in CATEGORIES.items() for tag in tags}
 
 
-def _read_catalog(path):
-    header, modules = [], []
+def _read_catalog(path, cluster):
+    """Return (cluster label, export date, modules on `cluster`) from the catalog JSON."""
     with open(path, encoding="utf-8") as f:
-        for line in f:
-            line = line.rstrip("\n")
-            if not line.strip():
-                continue
-            if line.startswith("#"):
-                header.append(line.lstrip("#").strip())
-                continue
-            cols = (line.split("\t") + [""] * 6)[:6]
-            name, versions, default, tags, url, desc = (c.strip() for c in cols)
-            modules.append({
-                "name": name,
-                "versions": [v for v in versions.split(";") if v],
-                "default": default,
-                "tags": [t for t in tags.split(";") if t],
-                "url": url,
-                "description": desc,
-            })
-    return header, modules
+        catalog = json.load(f)
+    info = next((c for c in catalog.get("clusters", []) if c.get("id") == cluster), None)
+    if info is None:
+        raise KeyError(f"no cluster '{cluster}' in {path}")
+    modules = []
+    for pkg in catalog.get("packages", []):
+        entry = pkg.get("clusters", {}).get(cluster)
+        if not entry:
+            continue
+        modules.append({
+            "name": entry["module"],
+            "versions": entry.get("versions", []),
+            "default": entry.get("default", ""),
+            "tags": entry.get("tags", []) + pkg.get("fields", []),
+            "url": pkg.get("docs") or entry.get("url", ""),
+            "description": pkg.get("summary") or entry.get("description", ""),
+        })
+    return info.get("label") or cluster.capitalize(), info.get("exported", "")[:10], modules
 
 
 def _anchor(text):
@@ -198,16 +200,13 @@ def on_page_markdown(markdown, page, config, files):
     if not match:
         return markdown
     key = match.group(1).lower()
-    cluster = key.capitalize()
-    path = os.path.join(config["docs_dir"], CATALOG.format(key))
+    path = os.path.join(config["docs_dir"], CATALOG)
     try:
-        header, modules = _read_catalog(path)
-    except OSError as e:
-        log.warning("module catalog: cannot read %s: %s", path, e)
-        notice = f"!!! warning\n    The {cluster} module catalog is not available yet.\n"
+        cluster, date, modules = _read_catalog(path, key)
+    except (OSError, KeyError, ValueError) as e:
+        log.warning("module catalog: cannot read %s for %s: %s", path, key, e)
+        notice = f"!!! warning\n    The {key.capitalize()} module catalog is not available yet.\n"
         return MARKER.sub(lambda _: notice, markdown).replace(DATE_MARKER, "(not available)")
-    generated = next((h for h in header if h.startswith("Generated")), "")
-    m = re.search(r"on (\d{4}-\d{2}-\d{2})", generated)
-    markdown = markdown.replace(DATE_MARKER, m.group(1) if m else "(unknown)")
+    markdown = markdown.replace(DATE_MARKER, date or "(unknown)")
     table = _render(modules, cluster)
     return MARKER.sub(lambda _: table, markdown)
