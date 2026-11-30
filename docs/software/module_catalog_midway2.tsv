@@ -315,7 +315,7 @@ ovito	3.0	3.0	visualization;chemistry;physics;materials	https://www.ovito.org/	S
 pandoc	1.13;2.9.2.1;3.0.1	1.13	text	http://www.pandoc.org	Document converter supporting many markup formats
 papi	5.5	5.5			
 parallel	latest	latest		https://www.gnu.org/software/parallel/	
-paraview	4.4;5.5;5.6		visualization	www.paraview.org	ParaView is an open-source, multi-platform data analysis and visualization application
+paraview	4.4;5.5;5.6		visualization	https://www.paraview.org	ParaView is an open-source, multi-platform data analysis and visualization application
 pari	2.15.3	2.15.3			
 parmetis	4.0.3+intelmpi-5.1+intel-16.0		library	http://glaros.dtc.umn.edu/gkhome/metis/parmetis/overview	Parallel Graph Partitioning and Fill-reducing Matrix Ordering
 PerformanceReports	7.0		development;debugging	http://www.allinea.com/products/ddt/	profiler
@@ -429,7 +429,7 @@ velvet	1.2.10	1.2.10
 vim	7.4;8.1		text editor	http://www.vim.org	advanced text editor
 vmd	1.9.2;1.9.3;1.9.4	1.9.2	visualization;biology	http://www.ks.uiuc.edu/Research/vmd/current/docs.html	molecular visualization program
 vpx	1.6	1.6	video;media	http://www.webmproject.org/code/releases/	
-vtk	7.0;7.1+python-2.7.12	7.0	visualization	www.vtk.org	The Visualization Toolkit (VTK) is an open-source, freely available software system for 3D computer graphics, image processing, and visualization.
+vtk	7.0;7.1+python-2.7.12	7.0	visualization	https://www.vtk.org	The Visualization Toolkit (VTK) is an open-source, freely available software system for 3D computer graphics, image processing, and visualization.
 vtune	2017;2018;2019;2020	2017	general programming	https://software.intel.com/en-us/intel-vtune-amplifier-xe	Intel Vtune Profiler developed by Intel Corp.
 wannier90	3.0	3.0	chemistry;simulation	http://wannier.org/index.html	Maximally localized Wannier functions.
 wcslib	7.3	7.3	library		WCSLIB is a C library, supplied with a full set of Fortran wrappers, that implements the World Coordinate System (WCS) standard in FITS (Flexible Image Transport System).
