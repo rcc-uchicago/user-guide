@@ -1,0 +1,6414 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../">
+      
+      
+        <link rel="next" href="../module-catalog-midway2/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Midway3 - RCC User Guide</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../css/timeago.css">
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  
+
+
+  
+  
+
+<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","G-BE96ZBJB57"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","G-BE96ZBJB57",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=G-BE96ZBJB57",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
+  
+    <script>"undefined"!=typeof __md_analytics&&__md_analytics()</script>
+  
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#midway3-software-module-catalog" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="RCC User Guide" class="md-header__button md-logo" aria-label="RCC User Guide" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            RCC User Guide
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Midway3
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://rcc.uchicago.edu/" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Main RCC website
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="RCC User Guide" class="md-nav__button md-logo" aria-label="RCC User Guide" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    RCC User Guide
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://rcc.uchicago.edu/" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Main RCC website
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ecosystems/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ecosystems
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../accounts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Accounts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../allocations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Allocations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Connection
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Connection
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../connection/main/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../connection/ssh/main/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    SSH
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../connection/open_ondemand/open_ondemand/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Open OnDemand
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ThinLinc
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ThinLinc
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../connection/thinlinc/main/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Basics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../connection/thinlinc/troubleshooting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Troubleshooting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../connection/globus/access-files/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Globus
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data Transfer
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Data Transfer
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_transfer/globus/transfer-files/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Globus
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_transfer/persistent_mapping/samba/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    SAMBA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_transfer/cli/cli/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CLI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data Sharing
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Data Sharing
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_sharing/access_control/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Filesystems
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_sharing/globus_sharing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Globus
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_sharing/http_sharing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Web Hosting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_7_4" id="__nav_7_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Datasets
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_7_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Datasets
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_sharing/databases/alphafold/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AlphaFold
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_sharing/databases/bfi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    BFI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_sharing/databases/booth/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Booth
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Storage
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Storage
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../storage/main/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Basics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../storage/faq/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FAQ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_9" >
+        
+          
+          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Computing
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_9">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Computing
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../slurm/main/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Scheduler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../slurm/partitions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Partitions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../slurm/sinteractive/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Interactive Jobs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../slurm/sbatch/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Batch Jobs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../slurm/faq/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FAQ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_10" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_10" id="__nav_10_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Software
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_10_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_10">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Software
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_10_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_10_2" id="__nav_10_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Module Catalog
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_10_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_10_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Module Catalog
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Midway3
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Midway3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#biology-bioinformatics" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Biology &amp; Bioinformatics
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#chemistry-materials" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Chemistry &amp; Materials
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#molecular-dynamics" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Molecular Dynamics
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#physics-astronomy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Physics &amp; Astronomy
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#earth-climate-science" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Earth &amp; Climate Science
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#gis-geospatial" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        GIS &amp; Geospatial
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#engineering-simulation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Engineering &amp; Simulation
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#imaging-microscopy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Imaging &amp; Microscopy
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#visualization-graphics" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Visualization &amp; Graphics
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ai-machine-learning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        AI &amp; Machine Learning
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#mathematics-statistics" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Mathematics &amp; Statistics
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#data-databases" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Data &amp; Databases
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#compilers-languages" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Compilers &amp; Languages
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#parallel-computing-gpu" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parallel Computing &amp; GPU
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#development-tools-libraries" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Development Tools &amp; Libraries
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#data-transfer-cloud" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Data Transfer &amp; Cloud
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cluster-utilities" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cluster Utilities
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#multimedia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Multimedia
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../module-catalog-midway2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Midway2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../compilers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Compilers
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../libraries/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Libraries
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dev-tools/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Developer Tools
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_10_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_10_6" id="__nav_10_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Commonly Used
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_10_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_10_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Commonly Used
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../apps-and-envs/alphafold/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Alphafold
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../apps-and-envs/singularity/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Apptainer & Singularity
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../apps-and-envs/binsanity/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    BinSanity
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../apps-and-envs/cesm/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CESM
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../apps-and-envs/cryosparc/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CryoSPARC
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../apps-and-envs/cudaq/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CUDA-Q
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../apps-and-envs/gaussian/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Gaussian
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../apps-and-envs/gromacs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    GROMACS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../apps-and-envs/jupyter/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Jupyter
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../apps-and-envs/lammps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    LAMMPS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../apps-and-envs/meshlab/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MeshLab
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../apps-and-envs/matlab/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MATLAB
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../apps-and-envs/mathematica/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Mathematica
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../apps-and-envs/metabat2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MetaBAT2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../apps-and-envs/namd/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    NAMD
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../apps-and-envs/nwchem/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    NWChem
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../apps-and-envs/openmm/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OpenMM
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../apps-and-envs/openpose/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OpenPose
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../apps-and-envs/orca/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ORCA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../apps-and-envs/perl/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Perl
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../apps-and-envs/python/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Python
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../apps-and-envs/r/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    R and RStudio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../apps-and-envs/charliecloud/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Charliecloud
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../apps-and-envs/slim/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    SLiM
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../apps-and-envs/snakemake/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Snakemake
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../apps-and-envs/spaceranger/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Space Ranger
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../apps-and-envs/spark/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Spark
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../apps-and-envs/stata/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Stata
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../apps-and-envs/tf-and-torch/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tensorflow and PyTorch
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../apps-and-envs/wrf/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    WRF
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_10_6_31" >
+        
+          
+          <label class="md-nav__link" for="__nav_10_6_31" id="__nav_10_6_31_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    VS Code (SCode)
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_10_6_31_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_10_6_31">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    VS Code (SCode)
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../apps-and-envs/scode/main/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Basics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../apps-and-envs/scode/extensions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Extensions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../apps-and-envs/scode/environments/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    SCode Environments
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../apps-and-envs/scode/python/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Python & Jupyter Notebook
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../apps-and-envs/scode/api/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../faq/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FAQ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11" >
+        
+          
+          <label class="md-nav__link" for="__nav_11" id="__nav_11_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tutorials
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_11_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_11">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Tutorials
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tutorials/kicp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    KICP
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tutorials/msca/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MSCA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_11_3" id="__nav_11_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    GIS
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_11_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_11_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    GIS
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tutorials/gis/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Basics
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tutorials/gis/geocoding/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Geocoding
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tutorials/gis/MidwayGeoSpatial/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Geospatial
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_11_4" id="__nav_11_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    SDE3
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_11_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_11_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    SDE3
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tutorials/sde3/overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tutorials/sde3/connection/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Connection
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tutorials/sde3/data-transfer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data Transfer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tutorials/sde3/compute/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Computing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tutorials/sde3/software/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Software
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_11_5" id="__nav_11_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    SDE2
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_11_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_11_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    SDE2
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tutorials/sde2/overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tutorials/sde2/connection/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Connection
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tutorials/sde2/data-transfer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data Transfer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tutorials/sde2/compute/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Computing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tutorials/sde2/software/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Software
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mistakes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Best Practices
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="midway3-software-module-catalog">Midway3 Software Module Catalog</h1>
+<p>This page lists the software modules available on Midway3 (<code>module avail</code> from <code>/software/modulefiles</code>), grouped by category. The list was last updated on 2026-11-30, so <code>module avail</code> on the cluster is always the authoritative source. For Midway2, see the <a href="../module-catalog-midway2/">Midway2 Software Module Catalog</a>.</p>
+<p>To load a module, use <code>module load &lt;module&gt;/&lt;version&gt;</code>, for example <code>module load lammps/29Aug2024</code>. If you omit the version, the default version (shown in <strong>bold</strong>) is loaded. See <a href="../#shared-software">Shared Software</a> for more on the <code>module</code> command.</p>
+<div class="admonition note">
+<p class="admonition-title">Modules for AMD CPUs</p>
+<p>The modules for the <code>amd</code> partitions are not included in this list. To see them, run <code>module use /software/modulefiles-amd</code> and then <code>module avail</code>.</p>
+</div>
+<p>There are <strong>242</strong> software modules on Midway3. A module may appear under more than one category.</p>
+<p><a href="#biology-bioinformatics">Biology &amp; Bioinformatics</a> (36) &middot; <a href="#chemistry-materials">Chemistry &amp; Materials</a> (28) &middot; <a href="#molecular-dynamics">Molecular Dynamics</a> (19) &middot; <a href="#physics-astronomy">Physics &amp; Astronomy</a> (19) &middot; <a href="#earth-climate-science">Earth &amp; Climate Science</a> (6) &middot; <a href="#gis-geospatial">GIS &amp; Geospatial</a> (16) &middot; <a href="#engineering-simulation">Engineering &amp; Simulation</a> (7) &middot; <a href="#imaging-microscopy">Imaging &amp; Microscopy</a> (28) &middot; <a href="#visualization-graphics">Visualization &amp; Graphics</a> (27) &middot; <a href="#ai-machine-learning">AI &amp; Machine Learning</a> (12) &middot; <a href="#mathematics-statistics">Mathematics &amp; Statistics</a> (24) &middot; <a href="#data-databases">Data &amp; Databases</a> (35) &middot; <a href="#compilers-languages">Compilers &amp; Languages</a> (42) &middot; <a href="#parallel-computing-gpu">Parallel Computing &amp; GPU</a> (38) &middot; <a href="#development-tools-libraries">Development Tools &amp; Libraries</a> (96) &middot; <a href="#data-transfer-cloud">Data Transfer &amp; Cloud</a> (5) &middot; <a href="#cluster-utilities">Cluster Utilities</a> (23) &middot; <a href="#multimedia">Multimedia</a> (4)</p>
+<h2 id="biology-bioinformatics">Biology &amp; Bioinformatics</h2>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Versions</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/RomeroLab/alphafast" target="_blank"><code>alphafast</code></a></td>
+<td><strong><code>1.0.0</code></strong> (default)</td>
+<td>Ultra-high-throughput AlphaFold 3 inference with MMseqs2-GPU (Apptainer SIF)</td>
+</tr>
+<tr>
+<td><a href="https://github.com/google-deepmind/alphafold" target="_blank"><code>alphafold</code></a></td>
+<td><code>2.0.0</code>, <code>2.2.0</code>, <strong><code>2.3.2</code></strong> (default), <code>3.0.0</code>, <code>3.0.1</code>, <code>3.0.2</code>, <code>3.0.3</code></td>
+<td>Protein structure prediction from amino-acid sequence.</td>
+</tr>
+<tr>
+<td><a href="https://ambermd.org/" target="_blank"><code>amber</code></a></td>
+<td><strong><code>20</code></strong> (default), <code>24</code>, <code>24-plumed</code></td>
+<td>Molecular dynamics suite for biomolecular simulation.</td>
+</tr>
+<tr>
+<td><a href="https://support.illumina.com/sequencing/sequencing_software/bcl2fastq-conversion-software.html" target="_blank"><code>bcl2fastq</code></a></td>
+<td><strong><code>2.20</code></strong> (default)</td>
+<td>Demultiplexes data and converts BCL files generated by Illumina sequencing systems to standard FASTQ file formats for downstream analysis.</td>
+</tr>
+<tr>
+<td><a href="https://www.beast2.org/" target="_blank"><code>beast2</code></a></td>
+<td><code>2.7.6</code>, <strong><code>2.7.7</code></strong> (default)</td>
+<td>BEAST2: Bayesian Evolutionary Analysis Sampling Trees 2.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/edgraham/BinSanity" target="_blank"><code>binsanity</code></a></td>
+<td><strong><code>0.5.4</code></strong> (default)</td>
+<td>BinSanity — metagenomics contig binning using coverage-based affinity propagation and GC content to recover Metagenome-Assembled Genomes (MAGs) from assembled contigs.</td>
+</tr>
+<tr>
+<td><a href="https://www.10xgenomics.com/support/software/cell-ranger" target="_blank"><code>cellranger</code></a></td>
+<td><strong><code>7.1</code></strong> (default), <code>9.0</code></td>
+<td>10x Genomics pipelines for single-cell RNA-seq data.</td>
+</tr>
+<tr>
+<td><a href="https://www.10xgenomics.com/support/software/cell-ranger/downloads/cr-ref-build-steps" target="_blank"><code>cellranger-reference</code></a></td>
+<td><strong><code>GRCh38-2024-A</code></strong> (default)</td>
+<td>10x Genomics Cell Ranger single-cell gene expression reference for the human genome, GRCh38 2024-A build. Reference data only, no executables.</td>
+</tr>
+<tr>
+<td><a href="https://grigoriefflab.umassmed.edu/ctf_estimation_ctffind_ctftilt" target="_blank"><code>ctffind</code></a></td>
+<td><strong><code>4.1.5</code></strong> (default), <code>4.1.14</code></td>
+<td>Programs for finding CTFs of electron micrographs.</td>
+</tr>
+<tr>
+<td><a href="http://www.bioinformatics.babraham.ac.uk/projects/fastqc/" target="_blank"><code>fastqc</code></a></td>
+<td><strong><code>0.12.1</code></strong> (default)</td>
+<td>A quality control tool for high throughput sequence data.</td>
+</tr>
+<tr>
+<td><a href="https://fsl.fmrib.ox.ac.uk/fsl/docs/" target="_blank"><code>fsl</code></a></td>
+<td><code>6.0.1</code>, <code>6.0.6.2</code>, <strong><code>6.0.7.3</code></strong> (default)</td>
+<td>Library of analysis tools for FMRI, MRI and diffusion brain imaging data.</td>
+</tr>
+<tr>
+<td><a href="https://gatk.broadinstitute.org/" target="_blank"><code>gatk</code></a></td>
+<td><strong><code>4.5.0</code></strong> (default)</td>
+<td>Genome Analysis Toolkit for variant discovery in sequencing data.</td>
+</tr>
+<tr>
+<td><code>gemma</code></td>
+<td><strong><code>0.98.5</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><a href="https://manual.gromacs.org/" target="_blank"><code>gromacs</code></a></td>
+<td><code>2020.4</code>, <code>2021.5</code>, <strong><code>2022.4</code></strong> (default), <code>2022.4-colvars</code>, <code>2025.1</code>, <code>2025.3</code></td>
+<td>Molecular dynamics package for simulating proteins, lipids and nucleic acids.</td>
+</tr>
+<tr>
+<td><a href="https://community.nanoporetech.com/docs/prepare/library_prep_protocols/Guppy-protocol/v/gpb_2003_v1_revat_14dec2018" target="_blank"><code>guppy</code></a></td>
+<td><strong><code>6.5</code></strong> (default)</td>
+<td>Nanopore Guppy is a data processing toolkit that contains the Oxford Nanopore Technologies’ basecalling algorithms, and several bioinformatic post-processing features.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/samtools/htslib" target="_blank"><code>htslib</code></a></td>
+<td><code>1.12</code>, <strong><code>1.16</code></strong> (default)</td>
+<td>C library for high-throughput sequencing data formats (originally distributed with samtools).</td>
+</tr>
+<tr>
+<td><a href="https://bitbucket.org/berkeleylab/metabat" target="_blank"><code>metabat2</code></a></td>
+<td><strong><code>2.18</code></strong> (default)</td>
+<td>MetaBAT2 — metagenome binning using depth-of-coverage and tetranucleotide frequency to recover Metagenome-Assembled Genomes (MAGs) from assembled contigs.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/soedinglab/MMseqs2" target="_blank"><code>mmseqs2</code></a></td>
+<td><strong><code>15-6f452</code></strong> (default)</td>
+<td>Software suite for searching and clustering huge protein and nucleotide sequence sets.</td>
+</tr>
+<tr>
+<td><a href="https://www.ks.uiuc.edu/Research/namd/" target="_blank"><code>namd</code></a></td>
+<td><strong><code>2.14</code></strong> (default), <code>2.14+intel-2022.0</code>, <code>2.14+intel-2022.0+cuda-11.5</code>, <code>2.14+intel-2022.0+cuda-11.5+multi</code>, <code>2.14+intel-2022.0+multi</code>, <code>2.14-multicore</code>, <code>3.0.1-multicore</code>, <code>3.0.1-multicore-cuda</code>, <code>3.0.1-netlrts-smp-cuda</code>, <code>3.0.1-verbs-smp-cuda</code>, <code>3.0b3-multicore-cuda</code>, <code>3.0b5-netlrts-smp-cuda</code>, <code>3.0b5-verbs-smp-cuda</code></td>
+<td>Parallel molecular dynamics code for large biomolecular systems.</td>
+</tr>
+<tr>
+<td><a href="https://www.nextflow.io/" target="_blank"><code>nextflow</code></a></td>
+<td><strong><code>24.10.6</code></strong> (default)</td>
+<td>Nextflow: Data-driven computational pipeline framework.</td>
+</tr>
+<tr>
+<td><a href="http://openbabel.org" target="_blank"><code>openbabel</code></a></td>
+<td><code>2.4</code>, <strong><code>3.3.1</code></strong> (default)</td>
+<td>toolbox for using chemical data</td>
+</tr>
+<tr>
+<td><a href="http://www.cog-genomics.org/plink" target="_blank"><code>plink</code></a></td>
+<td><strong><code>1.90b6.21</code></strong> (default)</td>
+<td>PLINK is a free, open-source whole genome association analysis toolset, designed to perform a range of basic, large-scale analyses in a computationally efficient manner.</td>
+</tr>
+<tr>
+<td><a href="http://www.plumed.org/" target="_blank"><code>plumed</code></a></td>
+<td><code>2.7</code>, <strong><code>2.7.3</code></strong> (default), <code>2.7.5</code>, <code>2.8.1</code>, <code>2.9.0</code>, <code>2.10.0</code></td>
+<td>A plugin that performs a wide variety of free energy methods and works with a large number of molecular dynamics codes</td>
+</tr>
+<tr>
+<td><a href="https://relion.readthedocs.io/" target="_blank"><code>relion</code></a></td>
+<td><code>3.1.3</code>, <strong><code>4.0.1</code></strong> (default), <code>5.0.0</code></td>
+<td>Cryo-EM image processing for single-particle analysis and tomography.</td>
+</tr>
+<tr>
+<td><code>relion_composite_masks</code></td>
+<td><strong><code>4.0.1</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><a href="https://github.com/RosettaCommons/RFdiffusion" target="_blank"><code>rfdiffusion</code></a></td>
+<td><strong><code>1.1.0</code></strong> (default)</td>
+<td>Open source method for protein structure generation, with or without conditional information (a motif, target etc).</td>
+</tr>
+<tr>
+<td><a href="http://www.htslib.org/doc/samtools.html" target="_blank"><code>samtools</code></a></td>
+<td><code>1.13</code>, <strong><code>1.22.1</code></strong> (default)</td>
+<td>Utilities for reading, writing and manipulating SAM/BAM/CRAM alignments.</td>
+</tr>
+<tr>
+<td><a href="https://messerlab.org/slim" target="_blank"><code>SLiM</code></a></td>
+<td><code>3.7.1</code>, <strong><code>4.0</code></strong> (default), <code>5.0</code>, <code>5.1</code>, <code>5.2</code>, <code>5.2-gui</code></td>
+<td>Selection on Linked Mutations (SLiM): A forward population genetic simulation for studying linkage effects, such as hitchhiking, background selection, and Hill-Robertson interference.</td>
+</tr>
+<tr>
+<td><code>spackenv</code></td>
+<td><strong><code>braker-2.1.6-bundle</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><a href="https://github.com/alexdobin/STAR" target="_blank"><code>STAR</code></a></td>
+<td><strong><code>2.7.11a</code></strong> (default)</td>
+<td>Spliced Transcripts Alignment to a Reference</td>
+</tr>
+<tr>
+<td><a href="https://services.healthtech.dtu.dk/service.php?TMHMM-2.0" target="_blank"><code>tmhmm</code></a></td>
+<td><strong><code>2.0</code></strong> (default)</td>
+<td>A tool for prediction of transmembrane helices in proteins</td>
+</tr>
+<tr>
+<td><a href="https://tomotwin-cryoet.readthedocs.io" target="_blank"><code>tomotwin</code></a></td>
+<td><strong><code>0.9.1.2</code></strong> (default)</td>
+<td>Deep metric learning particle picking for cryo-electron tomograms, with the napari-tomotwin plugin for interactive picking</td>
+</tr>
+<tr>
+<td><a href="https://github.com/DynaLabTeam/DynaLab" target="_blank"><code>upside2-md</code></a></td>
+<td><strong><code>1.0.0</code></strong> (default)</td>
+<td>molecular dynamics code designed for coarse-grained simulations of proteins</td>
+</tr>
+<tr>
+<td><a href="https://vcftools.github.io/man_latest.html" target="_blank"><code>vcftools</code></a></td>
+<td><strong><code>0.1.16</code></strong> (default)</td>
+<td>VCFtools is a set of tools written in Perl and C++ for working with VCF files, such as those generated by the 1000 Genomes Project.</td>
+</tr>
+<tr>
+<td><a href="https://www.ks.uiuc.edu/Research/vmd/" target="_blank"><code>vmd</code></a></td>
+<td><code>1.9.3</code>, <strong><code>1.9.4</code></strong> (default), <code>2.0.0</code></td>
+<td>molecular visualization and data analysis tool</td>
+</tr>
+<tr>
+<td><a href="https://www.xromm.org/xmalab/" target="_blank"><code>xmalab</code></a></td>
+<td><strong><code>2.1.0</code></strong> (default)</td>
+<td>software for X-ray reconstruction of moving morphology</td>
+</tr>
+</tbody>
+</table>
+<h2 id="chemistry-materials">Chemistry &amp; Materials</h2>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Versions</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://ambermd.org/" target="_blank"><code>amber</code></a></td>
+<td><strong><code>20</code></strong> (default), <code>24</code>, <code>24-plumed</code></td>
+<td>Molecular dynamics suite for biomolecular simulation.</td>
+</tr>
+<tr>
+<td><a href="http://ambermd.org/antechamber/antechamber.html" target="_blank"><code>antechamber</code></a></td>
+<td><strong><code>1.27</code></strong> (default)</td>
+<td>A set of auxiliary programs for molecular mechanic studies</td>
+</tr>
+<tr>
+<td><a href="https://www.cp2k.org/" target="_blank"><code>cp2k</code></a></td>
+<td><code>9.1</code>, <code>2023.2</code>, <code>2023.2-cpu</code>, <strong><code>2024.1-cpu</code></strong> (default)</td>
+<td>Quantum chemistry and solid-state physics package for atomistic simulation.</td>
+</tr>
+<tr>
+<td><a href="https://www.quantum-espresso.org/" target="_blank"><code>espresso</code></a></td>
+<td><code>6.1-west+intelmpi-2019.up7+intel-19.1.1</code>, <code>6.4+intelmpi-2021.5+intel-2022.0</code>, <strong><code>6.6+intelmpi-2019.up7+intel-19.1.1</code></strong> (default), <code>7.0+nvhpc-24.1</code>, <code>7.0+oneapi-2023.1</code>, <code>7.2+nvhpc-20.9</code>, <code>7.2+oneapi-2023.1</code>, <code>7.4+nvhpc-24.1</code>, <code>7.5+oneapi-2025.3</code></td>
+<td>Electronic-structure calculations and materials modeling using density functional theory.</td>
+</tr>
+<tr>
+<td><a href="https://gaussian.com/man/" target="_blank"><code>gaussian</code></a></td>
+<td><strong><code>09</code></strong> (default), <code>16RevA.03</code>, <code>16RevC.02</code></td>
+<td>Electronic structure program for computational chemistry.</td>
+</tr>
+<tr>
+<td><a href="https://manual.gromacs.org/" target="_blank"><code>gromacs</code></a></td>
+<td><code>2020.4</code>, <code>2021.5</code>, <strong><code>2022.4</code></strong> (default), <code>2022.4-colvars</code>, <code>2025.1</code>, <code>2025.3</code></td>
+<td>Molecular dynamics package for simulating proteins, lipids and nucleic acids.</td>
+</tr>
+<tr>
+<td><a href="https://glotzerlab.engin.umich.edu/hoomd-blue" target="_blank"><code>hoomd-blue</code></a></td>
+<td><code>2.9.7</code>, <code>3.0.0</code>, <code>3.8.1</code>, <code>4.1.0</code>, <strong><code>4.2.1</code></strong> (default), <code>4.9.1</code>, <code>5.1.1</code></td>
+<td>General-purpose particle simulation toolkit</td>
+</tr>
+<tr>
+<td><a href="https://docs.lammps.org/" target="_blank"><code>lammps</code></a></td>
+<td><code>17Apr2024</code>, <code>20Sep2021</code>, <code>20Sep2021-gpu</code>, <strong><code>21Nov2023</code></strong> (default), <code>22Jul2025</code>, <code>23Jun2022</code>, <code>23Jun2022-gpu</code>, <code>24Mar2022</code>, <code>24Mar2022-gpu</code>, <code>29Aug2024</code>, <code>29Oct2020</code></td>
+<td>Classical molecular dynamics code for materials modeling.</td>
+</tr>
+<tr>
+<td><a href="http://www.tddft.org/programs/Libxc/" target="_blank"><code>libxc</code></a></td>
+<td><strong><code>5.1.7+intelmpi-2019.up7+intel-19.1.1</code></strong> (default)</td>
+<td>A library of exchange-correlation functionals for density-functional theory.</td>
+</tr>
+<tr>
+<td><a href="https://ccsb.scripps.edu/mgltools/" target="_blank"><code>mgltools</code></a></td>
+<td><strong><code>1.5</code></strong> (default)</td>
+<td>The MGLTools software suite is developed at the Molecular Graphics Laboratory (MGL) for visualization and analysis of molecular structures.</td>
+</tr>
+<tr>
+<td><code>mopac</code></td>
+<td><strong><code>0</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><a href="https://www.ks.uiuc.edu/Research/namd/" target="_blank"><code>namd</code></a></td>
+<td><strong><code>2.14</code></strong> (default), <code>2.14+intel-2022.0</code>, <code>2.14+intel-2022.0+cuda-11.5</code>, <code>2.14+intel-2022.0+cuda-11.5+multi</code>, <code>2.14+intel-2022.0+multi</code>, <code>2.14-multicore</code>, <code>3.0.1-multicore</code>, <code>3.0.1-multicore-cuda</code>, <code>3.0.1-netlrts-smp-cuda</code>, <code>3.0.1-verbs-smp-cuda</code>, <code>3.0b3-multicore-cuda</code>, <code>3.0b5-netlrts-smp-cuda</code>, <code>3.0b5-verbs-smp-cuda</code></td>
+<td>Parallel molecular dynamics code for large biomolecular systems.</td>
+</tr>
+<tr>
+<td><code>nbo</code></td>
+<td><strong><code>7.0</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><a href="https://nwchemgit.github.io/index.html" target="_blank"><code>nwchem</code></a></td>
+<td><strong><code>7.2.2</code></strong> (default)</td>
+<td>open-source high-performance computational chemistry tools</td>
+</tr>
+<tr>
+<td><a href="http://openbabel.org" target="_blank"><code>openbabel</code></a></td>
+<td><code>2.4</code>, <strong><code>3.3.1</code></strong> (default)</td>
+<td>toolbox for using chemical data</td>
+</tr>
+<tr>
+<td><a href="http://openfoam.com/" target="_blank"><code>openfoam</code></a></td>
+<td><strong><code>2406</code></strong> (default)</td>
+<td>open-source CFD software</td>
+</tr>
+<tr>
+<td><a href="https://openmm.org/" target="_blank"><code>openmm</code></a></td>
+<td><code>7.5.1</code>, <strong><code>8.1.0</code></strong> (default)</td>
+<td>high-performance toolkit for molecular simulation</td>
+</tr>
+<tr>
+<td><a href="https://gitlab.com/Molcas/OpenMolcas" target="_blank"><code>openmolcas</code></a></td>
+<td><code>21.06</code>, <strong><code>23.06</code></strong> (default)</td>
+<td>quatum chemistry software package featuring the multiconfigurational approach</td>
+</tr>
+<tr>
+<td><a href="https://www.faccts.de/docs/orca/" target="_blank"><code>orca</code></a></td>
+<td><code>4.1</code>, <code>4.2</code>, <code>4.2.1</code>, <code>5.0.0</code>, <code>5.0.2</code>, <code>5.0.4</code>, <code>6.0.1</code>, <strong><code>6.1.0</code></strong> (default)</td>
+<td>Quantum chemistry package for molecular electronic structure.</td>
+</tr>
+<tr>
+<td><a href="https://www.ovito.org/" target="_blank"><code>ovito</code></a></td>
+<td><strong><code>3.7</code></strong> (default)</td>
+<td>Scientific visualization and analysis software for atomistic and particle simulation data</td>
+</tr>
+<tr>
+<td><a href="http://www.plumed.org/" target="_blank"><code>plumed</code></a></td>
+<td><code>2.7</code>, <strong><code>2.7.3</code></strong> (default), <code>2.7.5</code>, <code>2.8.1</code>, <code>2.9.0</code>, <code>2.10.0</code></td>
+<td>A plugin that performs a wide variety of free energy methods and works with a large number of molecular dynamics codes</td>
+</tr>
+<tr>
+<td><a href="https://github.com/SSAGESLabs/PySAGES" target="_blank"><code>pysages</code></a></td>
+<td><strong><code>0.4.0</code></strong> (default)</td>
+<td>Python package for advanced sampling in molecular simulation with GPU support</td>
+</tr>
+<tr>
+<td><a href="http://qboxcode.org/" target="_blank"><code>qbox</code></a></td>
+<td><strong><code>1.76.1+oneapi-2023.1</code></strong> (default)</td>
+<td>scalable parallel implementation of first-principles molecular dynamics (FPMD) based on the plane-wave, pseudopotential formalism</td>
+</tr>
+<tr>
+<td><a href="https://github.com/TinkerTools/tinker-hp" target="_blank"><code>tinker-hp</code></a></td>
+<td><strong><code>1.2-gpu</code></strong> (default)</td>
+<td>massively parallel molecular dynamics package with MPI and GPU acceleration</td>
+</tr>
+<tr>
+<td><a href="https://services.healthtech.dtu.dk/service.php?TMHMM-2.0" target="_blank"><code>tmhmm</code></a></td>
+<td><strong><code>2.0</code></strong> (default)</td>
+<td>A tool for prediction of transmembrane helices in proteins</td>
+</tr>
+<tr>
+<td><a href="https://www.vasp.at/wiki/" target="_blank"><code>vasp</code></a></td>
+<td><strong><code>6.2.1-cpu</code></strong> (default), <code>6.2.1-cpu-libbeef</code>, <code>6.2.1-cpu-libbeef-vtst</code>, <code>6.2.1-gpu</code>, <code>6.4.0-cpu-libbeef</code>, <code>6.4.0-gpu</code>, <code>6.4.0-gpu-libbeef</code></td>
+<td>Ab initio simulation of materials using density functional theory.</td>
+</tr>
+<tr>
+<td><a href="https://visit-dav.github.io/visit-website/index.html" target="_blank"><code>visit</code></a></td>
+<td><strong><code>3.3.1</code></strong> (default)</td>
+<td>visualization and data analysis tool</td>
+</tr>
+<tr>
+<td><a href="https://www.ks.uiuc.edu/Research/vmd/" target="_blank"><code>vmd</code></a></td>
+<td><code>1.9.3</code>, <strong><code>1.9.4</code></strong> (default), <code>2.0.0</code></td>
+<td>molecular visualization and data analysis tool</td>
+</tr>
+</tbody>
+</table>
+<h2 id="molecular-dynamics">Molecular Dynamics</h2>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Versions</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://ambermd.org/" target="_blank"><code>amber</code></a></td>
+<td><strong><code>20</code></strong> (default), <code>24</code>, <code>24-plumed</code></td>
+<td>Molecular dynamics suite for biomolecular simulation.</td>
+</tr>
+<tr>
+<td><a href="http://ambermd.org/antechamber/antechamber.html" target="_blank"><code>antechamber</code></a></td>
+<td><strong><code>1.27</code></strong> (default)</td>
+<td>A set of auxiliary programs for molecular mechanic studies</td>
+</tr>
+<tr>
+<td><a href="https://www.cp2k.org/" target="_blank"><code>cp2k</code></a></td>
+<td><code>9.1</code>, <code>2023.2</code>, <code>2023.2-cpu</code>, <strong><code>2024.1-cpu</code></strong> (default)</td>
+<td>Quantum chemistry and solid-state physics package for atomistic simulation.</td>
+</tr>
+<tr>
+<td><a href="https://www.quantum-espresso.org/" target="_blank"><code>espresso</code></a></td>
+<td><code>6.1-west+intelmpi-2019.up7+intel-19.1.1</code>, <code>6.4+intelmpi-2021.5+intel-2022.0</code>, <strong><code>6.6+intelmpi-2019.up7+intel-19.1.1</code></strong> (default), <code>7.0+nvhpc-24.1</code>, <code>7.0+oneapi-2023.1</code>, <code>7.2+nvhpc-20.9</code>, <code>7.2+oneapi-2023.1</code>, <code>7.4+nvhpc-24.1</code>, <code>7.5+oneapi-2025.3</code></td>
+<td>Electronic-structure calculations and materials modeling using density functional theory.</td>
+</tr>
+<tr>
+<td><a href="https://www.r-ccs.riken.jp/labs/cbrt/installation/" target="_blank"><code>genesis</code></a></td>
+<td><strong><code>2.4.1</code></strong> (default)</td>
+<td>GENESIS 2.4.1</td>
+</tr>
+<tr>
+<td><a href="https://manual.gromacs.org/" target="_blank"><code>gromacs</code></a></td>
+<td><code>2020.4</code>, <code>2021.5</code>, <strong><code>2022.4</code></strong> (default), <code>2022.4-colvars</code>, <code>2025.1</code>, <code>2025.3</code></td>
+<td>Molecular dynamics package for simulating proteins, lipids and nucleic acids.</td>
+</tr>
+<tr>
+<td><a href="https://glotzerlab.engin.umich.edu/hoomd-blue" target="_blank"><code>hoomd-blue</code></a></td>
+<td><code>2.9.7</code>, <code>3.0.0</code>, <code>3.8.1</code>, <code>4.1.0</code>, <strong><code>4.2.1</code></strong> (default), <code>4.9.1</code>, <code>5.1.1</code></td>
+<td>General-purpose particle simulation toolkit</td>
+</tr>
+<tr>
+<td><a href="https://docs.lammps.org/" target="_blank"><code>lammps</code></a></td>
+<td><code>17Apr2024</code>, <code>20Sep2021</code>, <code>20Sep2021-gpu</code>, <strong><code>21Nov2023</code></strong> (default), <code>22Jul2025</code>, <code>23Jun2022</code>, <code>23Jun2022-gpu</code>, <code>24Mar2022</code>, <code>24Mar2022-gpu</code>, <code>29Aug2024</code>, <code>29Oct2020</code></td>
+<td>Classical molecular dynamics code for materials modeling.</td>
+</tr>
+<tr>
+<td><a href="https://www.ks.uiuc.edu/Research/namd/" target="_blank"><code>namd</code></a></td>
+<td><strong><code>2.14</code></strong> (default), <code>2.14+intel-2022.0</code>, <code>2.14+intel-2022.0+cuda-11.5</code>, <code>2.14+intel-2022.0+cuda-11.5+multi</code>, <code>2.14+intel-2022.0+multi</code>, <code>2.14-multicore</code>, <code>3.0.1-multicore</code>, <code>3.0.1-multicore-cuda</code>, <code>3.0.1-netlrts-smp-cuda</code>, <code>3.0.1-verbs-smp-cuda</code>, <code>3.0b3-multicore-cuda</code>, <code>3.0b5-netlrts-smp-cuda</code>, <code>3.0b5-verbs-smp-cuda</code></td>
+<td>Parallel molecular dynamics code for large biomolecular systems.</td>
+</tr>
+<tr>
+<td><a href="https://nwchemgit.github.io/index.html" target="_blank"><code>nwchem</code></a></td>
+<td><strong><code>7.2.2</code></strong> (default)</td>
+<td>open-source high-performance computational chemistry tools</td>
+</tr>
+<tr>
+<td><a href="http://openbabel.org" target="_blank"><code>openbabel</code></a></td>
+<td><code>2.4</code>, <strong><code>3.3.1</code></strong> (default)</td>
+<td>toolbox for using chemical data</td>
+</tr>
+<tr>
+<td><a href="https://openmm.org/" target="_blank"><code>openmm</code></a></td>
+<td><code>7.5.1</code>, <strong><code>8.1.0</code></strong> (default)</td>
+<td>high-performance toolkit for molecular simulation</td>
+</tr>
+<tr>
+<td><a href="https://www.faccts.de/docs/orca/" target="_blank"><code>orca</code></a></td>
+<td><code>4.1</code>, <code>4.2</code>, <code>4.2.1</code>, <code>5.0.0</code>, <code>5.0.2</code>, <code>5.0.4</code>, <code>6.0.1</code>, <strong><code>6.1.0</code></strong> (default)</td>
+<td>Quantum chemistry package for molecular electronic structure.</td>
+</tr>
+<tr>
+<td><a href="http://www.plumed.org/" target="_blank"><code>plumed</code></a></td>
+<td><code>2.7</code>, <strong><code>2.7.3</code></strong> (default), <code>2.7.5</code>, <code>2.8.1</code>, <code>2.9.0</code>, <code>2.10.0</code></td>
+<td>A plugin that performs a wide variety of free energy methods and works with a large number of molecular dynamics codes</td>
+</tr>
+<tr>
+<td><a href="https://github.com/SSAGESLabs/PySAGES" target="_blank"><code>pysages</code></a></td>
+<td><strong><code>0.4.0</code></strong> (default)</td>
+<td>Python package for advanced sampling in molecular simulation with GPU support</td>
+</tr>
+<tr>
+<td><a href="http://qboxcode.org/" target="_blank"><code>qbox</code></a></td>
+<td><strong><code>1.76.1+oneapi-2023.1</code></strong> (default)</td>
+<td>scalable parallel implementation of first-principles molecular dynamics (FPMD) based on the plane-wave, pseudopotential formalism</td>
+</tr>
+<tr>
+<td><a href="https://github.com/TinkerTools/tinker-hp" target="_blank"><code>tinker-hp</code></a></td>
+<td><strong><code>1.2-gpu</code></strong> (default)</td>
+<td>massively parallel molecular dynamics package with MPI and GPU acceleration</td>
+</tr>
+<tr>
+<td><a href="https://github.com/DynaLabTeam/DynaLab" target="_blank"><code>upside2-md</code></a></td>
+<td><strong><code>1.0.0</code></strong> (default)</td>
+<td>molecular dynamics code designed for coarse-grained simulations of proteins</td>
+</tr>
+<tr>
+<td><a href="https://www.ks.uiuc.edu/Research/vmd/" target="_blank"><code>vmd</code></a></td>
+<td><code>1.9.3</code>, <strong><code>1.9.4</code></strong> (default), <code>2.0.0</code></td>
+<td>molecular visualization and data analysis tool</td>
+</tr>
+</tbody>
+</table>
+<h2 id="physics-astronomy">Physics &amp; Astronomy</h2>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Versions</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://ambermd.org/" target="_blank"><code>amber</code></a></td>
+<td><strong><code>20</code></strong> (default), <code>24</code>, <code>24-plumed</code></td>
+<td>Molecular dynamics suite for biomolecular simulation.</td>
+</tr>
+<tr>
+<td><a href="https://www.cp2k.org/" target="_blank"><code>cp2k</code></a></td>
+<td><code>9.1</code>, <code>2023.2</code>, <code>2023.2-cpu</code>, <strong><code>2024.1-cpu</code></strong> (default)</td>
+<td>Quantum chemistry and solid-state physics package for atomistic simulation.</td>
+</tr>
+<tr>
+<td><a href="https://grigoriefflab.umassmed.edu/ctf_estimation_ctffind_ctftilt" target="_blank"><code>ctffind</code></a></td>
+<td><strong><code>4.1.5</code></strong> (default), <code>4.1.14</code></td>
+<td>Programs for finding CTFs of electron micrographs.</td>
+</tr>
+<tr>
+<td><a href="https://nvidia.github.io/cuda-quantum/latest/index.html" target="_blank"><code>cudaq</code></a></td>
+<td><strong><code>0.12.0</code></strong> (default)</td>
+<td>cudaq and related packages for quantum computing simulations</td>
+</tr>
+<tr>
+<td><a href="https://www.quantum-espresso.org/" target="_blank"><code>espresso</code></a></td>
+<td><code>6.1-west+intelmpi-2019.up7+intel-19.1.1</code>, <code>6.4+intelmpi-2021.5+intel-2022.0</code>, <strong><code>6.6+intelmpi-2019.up7+intel-19.1.1</code></strong> (default), <code>7.0+nvhpc-24.1</code>, <code>7.0+oneapi-2023.1</code>, <code>7.2+nvhpc-20.9</code>, <code>7.2+oneapi-2023.1</code>, <code>7.4+nvhpc-24.1</code>, <code>7.5+oneapi-2025.3</code></td>
+<td>Electronic-structure calculations and materials modeling using density functional theory.</td>
+</tr>
+<tr>
+<td><a href="https://gaussian.com/man/" target="_blank"><code>gaussian</code></a></td>
+<td><strong><code>09</code></strong> (default), <code>16RevA.03</code>, <code>16RevC.02</code></td>
+<td>Electronic structure program for computational chemistry.</td>
+</tr>
+<tr>
+<td><a href="http://geant4.web.cern.ch/geant4/" target="_blank"><code>geant4</code></a></td>
+<td><code>10.7</code>, <strong><code>11.3</code></strong> (default)</td>
+<td>a toolkit for the simulation of particles through matter</td>
+</tr>
+<tr>
+<td><a href="https://glotzerlab.engin.umich.edu/hoomd-blue" target="_blank"><code>hoomd-blue</code></a></td>
+<td><code>2.9.7</code>, <code>3.0.0</code>, <code>3.8.1</code>, <code>4.1.0</code>, <strong><code>4.2.1</code></strong> (default), <code>4.9.1</code>, <code>5.1.1</code></td>
+<td>General-purpose particle simulation toolkit</td>
+</tr>
+<tr>
+<td><a href="https://docs.lammps.org/" target="_blank"><code>lammps</code></a></td>
+<td><code>17Apr2024</code>, <code>20Sep2021</code>, <code>20Sep2021-gpu</code>, <strong><code>21Nov2023</code></strong> (default), <code>22Jul2025</code>, <code>23Jun2022</code>, <code>23Jun2022-gpu</code>, <code>24Mar2022</code>, <code>24Mar2022-gpu</code>, <code>29Aug2024</code>, <code>29Oct2020</code></td>
+<td>Classical molecular dynamics code for materials modeling.</td>
+</tr>
+<tr>
+<td><a href="https://www.lumerical.com" target="_blank"><code>lumerical</code></a></td>
+<td><code>2020a</code>, <strong><code>2022-R2.1</code></strong> (default), <code>2024-R2.3</code></td>
+<td>photonics modeling and simulations</td>
+</tr>
+<tr>
+<td><a href="https://nwchemgit.github.io/index.html" target="_blank"><code>nwchem</code></a></td>
+<td><strong><code>7.2.2</code></strong> (default)</td>
+<td>open-source high-performance computational chemistry tools</td>
+</tr>
+<tr>
+<td><a href="https://www.faccts.de/docs/orca/" target="_blank"><code>orca</code></a></td>
+<td><code>4.1</code>, <code>4.2</code>, <code>4.2.1</code>, <code>5.0.0</code>, <code>5.0.2</code>, <code>5.0.4</code>, <code>6.0.1</code>, <strong><code>6.1.0</code></strong> (default)</td>
+<td>Quantum chemistry package for molecular electronic structure.</td>
+</tr>
+<tr>
+<td><a href="https://www.ovito.org/" target="_blank"><code>ovito</code></a></td>
+<td><strong><code>3.7</code></strong> (default)</td>
+<td>Scientific visualization and analysis software for atomistic and particle simulation data</td>
+</tr>
+<tr>
+<td><a href="https://ramses-organisation.readthedocs.io" target="_blank"><code>ramses</code></a></td>
+<td><strong><code>2025.05</code></strong> (default)</td>
+<td>Platform to develop applications using Adaptive Mesh Refinement (AMR) for computational astrophysics</td>
+</tr>
+<tr>
+<td><a href="https://www.sonnetsoftware.com/resources/documentation" target="_blank"><code>sonnet</code></a></td>
+<td><code>18.58</code>, <strong><code>19.52</code></strong> (default)</td>
+<td>2.5D/3D planar EM simulation suite from Sonnet Software</td>
+</tr>
+<tr>
+<td><a href="https://github.com/TinkerTools/tinker-hp" target="_blank"><code>tinker-hp</code></a></td>
+<td><strong><code>1.2-gpu</code></strong> (default)</td>
+<td>massively parallel molecular dynamics package with MPI and GPU acceleration</td>
+</tr>
+<tr>
+<td><a href="https://www.vasp.at/wiki/" target="_blank"><code>vasp</code></a></td>
+<td><strong><code>6.2.1-cpu</code></strong> (default), <code>6.2.1-cpu-libbeef</code>, <code>6.2.1-cpu-libbeef-vtst</code>, <code>6.2.1-gpu</code>, <code>6.4.0-cpu-libbeef</code>, <code>6.4.0-gpu</code>, <code>6.4.0-gpu-libbeef</code></td>
+<td>Ab initio simulation of materials using density functional theory.</td>
+</tr>
+<tr>
+<td><a href="https://visit-dav.github.io/visit-website/index.html" target="_blank"><code>visit</code></a></td>
+<td><strong><code>3.3.1</code></strong> (default)</td>
+<td>visualization and data analysis tool</td>
+</tr>
+<tr>
+<td><a href="https://www.ks.uiuc.edu/Research/vmd/" target="_blank"><code>vmd</code></a></td>
+<td><code>1.9.3</code>, <strong><code>1.9.4</code></strong> (default), <code>2.0.0</code></td>
+<td>molecular visualization and data analysis tool</td>
+</tr>
+</tbody>
+</table>
+<h2 id="earth-climate-science">Earth &amp; Climate Science</h2>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Versions</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://code.mpimet.mpg.de/projects/cdo" target="_blank"><code>cdo</code></a></td>
+<td><strong><code>2.4</code></strong> (default)</td>
+<td>Climate Data Operators: command-line tools to manipulate and analyze climate and forecast model data.</td>
+</tr>
+<tr>
+<td><a href="https://www.cesm.ucar.edu" target="_blank"><code>cesm</code></a></td>
+<td><strong><code>2.1.5</code></strong> (default), <code>2.1.5-BW1850-f19_g17-gnu-openmpi</code>, <code>2.1.5-BWma1850-f19_g17-gnu-openmpi</code>, <code>2.2.2</code>, <code>2.2.2-F2000climo-f19_g17-gnu-openmpi</code></td>
+<td>CESM 2.1.5 - Community Earth System Model</td>
+</tr>
+<tr>
+<td><a href="https://issm.jpl.nasa.gov/" target="_blank"><code>issm</code></a></td>
+<td><strong><code>2026.3</code></strong> (default)</td>
+<td>Ice-sheet and Sea-level System Model, a parallel finite element framework for ice sheet and sea level modelling, with the MATLAB interface</td>
+</tr>
+<tr>
+<td><a href="https://www.unidata.ucar.edu/software/netcdf/" target="_blank"><code>netcdf</code></a></td>
+<td><strong><code>4.7+intelmpi-2019.up7+intel-19.1.1</code></strong> (default), <code>4.9.2+gcc-12.2.0</code>, <code>4.9.3+oneapi-2023.1</code></td>
+<td>Libraries and tools for array-oriented scientific data, widely used for climate and ocean data.</td>
+</tr>
+<tr>
+<td><code>udunits</code></td>
+<td><strong><code>2.2</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><a href="https://www.mmm.ucar.edu/models/wrf" target="_blank"><code>wrf</code></a></td>
+<td><code>4.1.5</code>, <strong><code>4.7.1</code></strong> (default)</td>
+<td>Weather Research and Forecasting model for atmospheric research and forecasting.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="gis-geospatial">GIS &amp; Geospatial</h2>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Versions</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://arrow.apache.org/" target="_blank"><code>arrow</code></a></td>
+<td><strong><code>17.0.0+gcc-12.2.0</code></strong> (default)</td>
+<td>Apache Arrow with Parquet support for GeoParquet</td>
+</tr>
+<tr>
+<td><a href="https://gdal.org/" target="_blank"><code>gdal</code></a></td>
+<td><strong><code>2.4</code></strong> (default), <code>3.3.3</code>, <code>3.9.2+gcc-12.2.0</code>, <code>3.11.5+gcc-12.2.0</code>, <code>3.12.1+gcc-12.2.0</code></td>
+<td>Translator library and command-line tools for raster and vector geospatial data formats.</td>
+</tr>
+<tr>
+<td><a href="https://libgeos.org/" target="_blank"><code>geos</code></a></td>
+<td><strong><code>3.9.1</code></strong> (default), <code>3.12.2+gcc-12.2.0</code>, <code>3.13.0+gcc-12.2.0</code></td>
+<td>C/C++ geometry engine used by GDAL, PostGIS, Shapely and other spatial tools.</td>
+</tr>
+<tr>
+<td><code>gis</code></td>
+<td><strong><code>R-4.2.1</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><a href="http://www.hdfgroup.org/HDF5" target="_blank"><code>hdf5</code></a></td>
+<td><code>1.8.16+intelmpi-5.1+intel-16.0</code>, <strong><code>1.12.0</code></strong> (default), <code>1.12.0+intelmpi-2019.up7+intel-19.1.1</code>, <code>1.14.3</code>, <code>1.14.3+nvhpc-23.11</code>, <code>1.14.3+oneapi-2023.1</code>, <code>1.14.4+gcc-12.2.0</code>, <code>2.1.1+oneapi-2025.3</code></td>
+<td>Library and file format to manage, process, and store heterogeneous data.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/OSGeo/libgeotiff" target="_blank"><code>libgeotiff</code></a></td>
+<td><strong><code>1.7.3+gcc-12.2.0</code></strong> (default)</td>
+<td>GeoTIFF library for georeferenced raster imagery</td>
+</tr>
+<tr>
+<td><a href="http://www.libtiff.org/libtiff.html" target="_blank"><code>libtiff</code></a></td>
+<td><strong><code>4.2.0</code></strong> (default), <code>4.6.0</code>, <code>4.7.0</code>, <code>4.7.0+gcc-12.2.0</code></td>
+<td>libtiff is a set of C functions (a library) that support the manipulation of TIFF image files.</td>
+</tr>
+<tr>
+<td><a href="https://www.unidata.ucar.edu/software/netcdf/" target="_blank"><code>netcdf</code></a></td>
+<td><strong><code>4.7+intelmpi-2019.up7+intel-19.1.1</code></strong> (default), <code>4.9.2+gcc-12.2.0</code>, <code>4.9.3+oneapi-2023.1</code></td>
+<td>Libraries and tools for array-oriented scientific data, widely used for climate and ocean data.</td>
+</tr>
+<tr>
+<td><a href="https://www.openjpeg.org/" target="_blank"><code>openjpeg</code></a></td>
+<td><strong><code>2.5.2+gcc-12.2.0</code></strong> (default)</td>
+<td>JPEG2000 codec library for Sentinel-2 and satellite imagery</td>
+</tr>
+<tr>
+<td><a href="https://pelias.io" target="_blank"><code>pelias</code></a></td>
+<td><strong><code>na</code></strong> (default)</td>
+<td>Pelias Geocoder (North America, offline; Apptainer-based, no Docker)</td>
+</tr>
+<tr>
+<td><a href="https://proj.org/" target="_blank"><code>proj</code></a></td>
+<td><strong><code>4.9</code></strong> (default), <code>7.2</code>, <code>9.4.0+gcc-12.2.0</code>, <code>9.5.0+gcc-12.2.0</code></td>
+<td>Cartographic projection and coordinate transformation library.</td>
+</tr>
+<tr>
+<td><a href="https://qgis.org/" target="_blank"><code>qgis-ltr</code></a></td>
+<td><strong><code>3.34.4</code></strong> (default)</td>
+<td>Desktop geographic information system for viewing, editing and analyzing spatial data.</td>
+</tr>
+<tr>
+<td><a href="https://www.gaia-gis.it/fossil/libspatialite/" target="_blank"><code>spatialite</code></a></td>
+<td><strong><code>5.1.0+gcc-12.2.0</code></strong> (default)</td>
+<td>SpatiaLite 5.1.0 – spatial extension for SQLite</td>
+</tr>
+<tr>
+<td><a href="https://www.sqlite.org/" target="_blank"><code>sqlite</code></a></td>
+<td><code>3.36.0</code>, <strong><code>3460100+gcc-12.2.0</code></strong> (default)</td>
+<td>SQLite database engine with geospatial extensions enabled</td>
+</tr>
+<tr>
+<td><a href="https://tiledb.com/" target="_blank"><code>tiledb</code></a></td>
+<td><strong><code>2.26.0+gcc-12.2.0</code></strong> (default)</td>
+<td>TileDB - Multi-dimensional array storage engine for geospatial data</td>
+</tr>
+<tr>
+<td><a href="https://github.com/felt/tippecanoe/" target="_blank"><code>tippecanoe</code></a></td>
+<td><strong><code>1</code></strong> (default)</td>
+<td>The goal of Tippecanoe is to enable making a scale-independent view of your data, so that at any level from the entire world to a single building, you can see the density and texture of the data rather than a simplification from dropping supposedly unimportant features or clustering or aggregating them.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="engineering-simulation">Engineering &amp; Simulation</h2>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Versions</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="http://www.comsol.com" target="_blank"><code>comsol</code></a></td>
+<td><code>5.6</code>, <code>6.0</code>, <code>6.1</code>, <code>6.2</code>, <code>6.3</code>, <strong><code>6.4</code></strong> (default)</td>
+<td>physics simulations</td>
+</tr>
+<tr>
+<td><a href="http://geant4.web.cern.ch/geant4/" target="_blank"><code>geant4</code></a></td>
+<td><code>10.7</code>, <strong><code>11.3</code></strong> (default)</td>
+<td>a toolkit for the simulation of particles through matter</td>
+</tr>
+<tr>
+<td><a href="https://issm.jpl.nasa.gov/" target="_blank"><code>issm</code></a></td>
+<td><strong><code>2026.3</code></strong> (default)</td>
+<td>Ice-sheet and Sea-level System Model, a parallel finite element framework for ice sheet and sea level modelling, with the MATLAB interface</td>
+</tr>
+<tr>
+<td><a href="https://www.lumerical.com" target="_blank"><code>lumerical</code></a></td>
+<td><code>2020a</code>, <strong><code>2022-R2.1</code></strong> (default), <code>2024-R2.3</code></td>
+<td>photonics modeling and simulations</td>
+</tr>
+<tr>
+<td><a href="https://www.mathworks.com/help/matlab/" target="_blank"><code>matlab</code></a></td>
+<td><code>2020b</code>, <code>2021b</code>, <code>2022a</code>, <code>2022b</code>, <strong><code>2023a</code></strong> (default)</td>
+<td>Numerical computing environment and language for algorithm development and data analysis.</td>
+</tr>
+<tr>
+<td><a href="https://www.meshlab.net" target="_blank"><code>meshlab</code></a></td>
+<td><strong><code>2025.07</code></strong> (default)</td>
+<td>MeshLab 2025.07 - open-source 3D mesh processing and editing (Apptainer image)</td>
+</tr>
+<tr>
+<td><a href="http://openfoam.com/" target="_blank"><code>openfoam</code></a></td>
+<td><strong><code>2406</code></strong> (default)</td>
+<td>open-source CFD software</td>
+</tr>
+</tbody>
+</table>
+<h2 id="imaging-microscopy">Imaging &amp; Microscopy</h2>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Versions</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://afni.nimh.nih.gov" target="_blank"><code>afni</code></a></td>
+<td><code>18.0</code>, <code>22.0</code>, <strong><code>2025.09.19.1440</code></strong> (default)</td>
+<td>AFNI (Analysis of Functional NeuroImages) is a set of C programs for processing, analyzing, and displaying functional MRI (FMRI) data.</td>
+</tr>
+<tr>
+<td><code>ANTs</code></td>
+<td><strong><code>2.5</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><a href="https://aomedia.googlesource.com/aom/" target="_blank"><code>aom</code></a></td>
+<td><strong><code>3.9.0+gcc-12.2.0</code></strong> (default)</td>
+<td>AOMedia Video 1 (AV1) codec library for VIF image format support</td>
+</tr>
+<tr>
+<td><a href="http://www.itksnap.org/pmwiki/pmwiki.php?n=Convert3D.Convert3D" target="_blank"><code>c3d</code></a></td>
+<td><strong><code>1.1</code></strong> (default)</td>
+<td>A command-line tool for converting 3D images between common file formats</td>
+</tr>
+<tr>
+<td><a href="https://cistem.org/" target="_blank"><code>cistem</code></a></td>
+<td><strong><code>1.0.0-beta</code></strong> (default)</td>
+<td>cisTEM is user-friendly software to process cryo-EM images of macromolecular complexes and obtain high-resolution 3D reconstructions from them.</td>
+</tr>
+<tr>
+<td><a href="https://eman2.org" target="_blank"><code>eman2</code></a></td>
+<td><strong><code>2.99.72</code></strong> (default)</td>
+<td>EMAN2 + SPARX + SPHIRE suite for cryo-EM/cryo-ET image processing (conda).</td>
+</tr>
+<tr>
+<td><a href="https://imagej.net/software/fiji/downloads" target="_blank"><code>fiji</code></a></td>
+<td><code>154</code>, <strong><code>20260307-1417</code></strong> (default), <code>20261013-1517</code></td>
+<td>Open-source image processing package (ImageJ distribution) with ThunderSTORM 1.3 preinstalled.</td>
+</tr>
+<tr>
+<td><a href="https://surfer.nmr.mgh.harvard.edu/" target="_blank"><code>freesurfer</code></a></td>
+<td><strong><code>7.3</code></strong> (default), <code>7.4</code>, <code>8.1.0+gcc-7.4.0</code></td>
+<td>Analysis and visualization of structural and functional brain MRI.</td>
+</tr>
+<tr>
+<td><a href="https://fsl.fmrib.ox.ac.uk/fsl/docs/" target="_blank"><code>fsl</code></a></td>
+<td><code>6.0.1</code>, <code>6.0.6.2</code>, <strong><code>6.0.7.3</code></strong> (default)</td>
+<td>Library of analysis tools for FMRI, MRI and diffusion brain imaging data.</td>
+</tr>
+<tr>
+<td><a href="https://imagej.net/ij/" target="_blank"><code>imagej</code></a></td>
+<td><strong><code>154</code></strong> (default)</td>
+<td>open-source image processing package</td>
+</tr>
+<tr>
+<td><a href="http://www.imagemagick.org/script/index.php" target="_blank"><code>imagemagick</code></a></td>
+<td><strong><code>7.1.1</code></strong> (default)</td>
+<td>ImageMagick can create, edit, compose, or convert bitmap images.</td>
+</tr>
+<tr>
+<td><a href="http://www.imagemagick.org" target="_blank"><code>ImageMagick</code></a></td>
+<td><strong><code>7.1.1-7</code></strong> (default)</td>
+<td>ImageMagick can create, edit, compose, or convert bitmap images.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/IsoNet-cryoET/IsoNet2" target="_blank"><code>isonet2</code></a></td>
+<td><strong><code>2.0.1b</code></strong> (default)</td>
+<td>Deep-learning software for simultaneous missing wedge correction, denoising, and CTF correction in cryo-electron tomography reconstructions</td>
+</tr>
+<tr>
+<td><a href="https://www.ece.uvic.ca/~frodo/jasper/" target="_blank"><code>jasper</code></a></td>
+<td><strong><code>1.900.1</code></strong> (default)</td>
+<td>JasPer is a software-based implementation of the codec specified in the JPEG-2000 Part-1 standard (ISO/IEC 15444-1).</td>
+</tr>
+<tr>
+<td><a href="https://github.com/OSGeo/libgeotiff" target="_blank"><code>libgeotiff</code></a></td>
+<td><strong><code>1.7.3+gcc-12.2.0</code></strong> (default)</td>
+<td>GeoTIFF library for georeferenced raster imagery</td>
+</tr>
+<tr>
+<td><a href="https://libjpeg-turbo.org/" target="_blank"><code>libjpeg-turbo</code></a></td>
+<td><strong><code>3.2.0</code></strong> (default)</td>
+<td>SIMD-accelerated libjpeg-compatible JPEG codec library (provides libjpeg + jpeglib.h).</td>
+</tr>
+<tr>
+<td><a href="http://www.libtiff.org/libtiff.html" target="_blank"><code>libtiff</code></a></td>
+<td><strong><code>4.2.0</code></strong> (default), <code>4.6.0</code>, <code>4.7.0</code>, <code>4.7.0+gcc-12.2.0</code></td>
+<td>libtiff is a set of C functions (a library) that support the manipulation of TIFF image files.</td>
+</tr>
+<tr>
+<td><a href="https://libvips.github.io/libvips/" target="_blank"><code>libvips</code></a></td>
+<td><code>8.13.3</code>, <code>8.15.3</code>, <strong><code>8.18.2</code></strong> (default)</td>
+<td>libvips is a fast image processing library with low memory needs.</td>
+</tr>
+<tr>
+<td><a href="https://developers.google.com/speed/webp" target="_blank"><code>libwebp</code></a></td>
+<td><strong><code>1.6.0</code></strong> (default)</td>
+<td>WebP image codec library (libwebp, libwebpmux, libwebpdemux, libsharpyuv).</td>
+</tr>
+<tr>
+<td><a href="https://mcmicro.org/overview/" target="_blank"><code>mcmicro</code></a></td>
+<td><strong><code>1</code></strong> (default)</td>
+<td>MCMICRO is used for processing and analyzing multiplexed images</td>
+</tr>
+<tr>
+<td><a href="https://www.meshlab.net" target="_blank"><code>meshlab</code></a></td>
+<td><strong><code>2025.07</code></strong> (default)</td>
+<td>MeshLab 2025.07 - open-source 3D mesh processing and editing (Apptainer image)</td>
+</tr>
+<tr>
+<td><code>opencv</code></td>
+<td><strong><code>4.0</code></strong> (default)</td>
+<td>open-source computer vision library</td>
+</tr>
+<tr>
+<td><a href="https://www.openjpeg.org/" target="_blank"><code>openjpeg</code></a></td>
+<td><strong><code>2.5.2+gcc-12.2.0</code></strong> (default)</td>
+<td>JPEG2000 codec library for Sentinel-2 and satellite imagery</td>
+</tr>
+<tr>
+<td><a href="https://relion.readthedocs.io/" target="_blank"><code>relion</code></a></td>
+<td><code>3.1.3</code>, <strong><code>4.0.1</code></strong> (default), <code>5.0.0</code></td>
+<td>Cryo-EM image processing for single-particle analysis and tomography.</td>
+</tr>
+<tr>
+<td><code>relion_composite_masks</code></td>
+<td><strong><code>4.0.1</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><a href="https://www.slicer.org/" target="_blank"><code>slicer</code></a></td>
+<td><code>4.10.2</code>, <code>4.11</code>, <strong><code>5.8.1</code></strong> (default)</td>
+<td>3D Slicer is a free, open source and multi-platform software package widely used for medical, biomedical, and related imaging research.</td>
+</tr>
+<tr>
+<td><a href="https://tomotwin-cryoet.readthedocs.io" target="_blank"><code>tomotwin</code></a></td>
+<td><strong><code>0.9.1.2</code></strong> (default)</td>
+<td>Deep metric learning particle picking for cryo-electron tomograms, with the napari-tomotwin plugin for interactive picking</td>
+</tr>
+<tr>
+<td><a href="https://www.xromm.org/xmalab/" target="_blank"><code>xmalab</code></a></td>
+<td><strong><code>2.1.0</code></strong> (default)</td>
+<td>software for X-ray reconstruction of moving morphology</td>
+</tr>
+</tbody>
+</table>
+<h2 id="visualization-graphics">Visualization &amp; Graphics</h2>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Versions</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>blender</code></td>
+<td><strong><code>3.2</code></strong> (default)</td>
+<td>open-source 3D computer graphics software tool</td>
+</tr>
+<tr>
+<td><a href="https://imagej.net/software/fiji/downloads" target="_blank"><code>fiji</code></a></td>
+<td><code>154</code>, <strong><code>20260307-1417</code></strong> (default), <code>20261013-1517</code></td>
+<td>Open-source image processing package (ImageJ distribution) with ThunderSTORM 1.3 preinstalled.</td>
+</tr>
+<tr>
+<td><a href="https://gdal.org/" target="_blank"><code>gdal</code></a></td>
+<td><strong><code>2.4</code></strong> (default), <code>3.3.3</code>, <code>3.9.2+gcc-12.2.0</code>, <code>3.11.5+gcc-12.2.0</code>, <code>3.12.1+gcc-12.2.0</code></td>
+<td>Translator library and command-line tools for raster and vector geospatial data formats.</td>
+</tr>
+<tr>
+<td><code>gephi</code></td>
+<td><strong><code>0.9</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><code>glew</code></td>
+<td><strong><code>2.1</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><code>gnuplot</code></td>
+<td><strong><code>5.4.2</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><code>grace</code></td>
+<td><strong><code>5.1</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><a href="https://graphviz.org" target="_blank"><code>graphviz</code></a></td>
+<td><strong><code>2.47</code></strong> (default)</td>
+<td>open source graph visualization software</td>
+</tr>
+<tr>
+<td><a href="http://www.exelisvis.com/ProductsServices/IDL.aspx" target="_blank"><code>idl</code></a></td>
+<td><strong><code>8.2</code></strong> (default)</td>
+<td>scientific programming language for visualization</td>
+</tr>
+<tr>
+<td><a href="https://imagej.net/ij/" target="_blank"><code>imagej</code></a></td>
+<td><strong><code>154</code></strong> (default)</td>
+<td>open-source image processing package</td>
+</tr>
+<tr>
+<td><a href="https://libjpeg-turbo.org/" target="_blank"><code>libjpeg-turbo</code></a></td>
+<td><strong><code>3.2.0</code></strong> (default)</td>
+<td>SIMD-accelerated libjpeg-compatible JPEG codec library (provides libjpeg + jpeglib.h).</td>
+</tr>
+<tr>
+<td><a href="https://developers.google.com/speed/webp" target="_blank"><code>libwebp</code></a></td>
+<td><strong><code>1.6.0</code></strong> (default)</td>
+<td>WebP image codec library (libwebp, libwebpmux, libwebpdemux, libsharpyuv).</td>
+</tr>
+<tr>
+<td><a href="https://www.meshlab.net" target="_blank"><code>meshlab</code></a></td>
+<td><strong><code>2025.07</code></strong> (default)</td>
+<td>MeshLab 2025.07 - open-source 3D mesh processing and editing (Apptainer image)</td>
+</tr>
+<tr>
+<td><a href="https://ccsb.scripps.edu/mgltools/" target="_blank"><code>mgltools</code></a></td>
+<td><strong><code>1.5</code></strong> (default)</td>
+<td>The MGLTools software suite is developed at the Molecular Graphics Laboratory (MGL) for visualization and analysis of molecular structures.</td>
+</tr>
+<tr>
+<td><a href="https://www.ovito.org/" target="_blank"><code>ovito</code></a></td>
+<td><strong><code>3.7</code></strong> (default)</td>
+<td>Scientific visualization and analysis software for atomistic and particle simulation data</td>
+</tr>
+<tr>
+<td><a href="https://docs.paraview.org/" target="_blank"><code>paraview</code></a></td>
+<td><strong><code>5.11.1</code></strong> (default)</td>
+<td>Parallel visualization and analysis of large scientific datasets.</td>
+</tr>
+<tr>
+<td><a href="https://qgis.org/" target="_blank"><code>qgis-ltr</code></a></td>
+<td><strong><code>3.34.4</code></strong> (default)</td>
+<td>Desktop geographic information system for viewing, editing and analyzing spatial data.</td>
+</tr>
+<tr>
+<td><code>qt</code></td>
+<td><strong><code>5.15</code></strong> (default), <code>5.15+gcc-7.4.0</code>, <code>5.15+gcc-10.2.0</code></td>
+<td>Qt5</td>
+</tr>
+<tr>
+<td><a href="https://www.r-project.org/" target="_blank"><code>R</code></a></td>
+<td><code>3.6.3</code>, <code>4.0.3</code>, <code>4.1.0</code>, <code>4.2.0</code>, <code>4.2.1</code>, <code>4.2.1-no-openblas</code>, <code>4.2.2</code>, <code>4.2.3</code>, <code>4.3.1</code>, <code>4.3.3</code>, <strong><code>4.4.1</code></strong> (default), <code>4.4.1+oneapi-2024.2.0</code>, <code>4.4.2+gcc-13.2.0</code>, <code>4.5.1</code>, <code>4.5.3</code>, <code>4.6.0</code>, <code>4.6.2</code></td>
+<td>Language and environment for statistical computing and graphics.</td>
+</tr>
+<tr>
+<td><code>rstudio-server</code></td>
+<td><strong><code>2023.12.0+gcc-12.2.0</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><a href="https://www.slicer.org/" target="_blank"><code>slicer</code></a></td>
+<td><code>4.10.2</code>, <code>4.11</code>, <strong><code>5.8.1</code></strong> (default)</td>
+<td>3D Slicer is a free, open source and multi-platform software package widely used for medical, biomedical, and related imaging research.</td>
+</tr>
+<tr>
+<td><a href="https://messerlab.org/slim" target="_blank"><code>SLiM</code></a></td>
+<td><code>3.7.1</code>, <strong><code>4.0</code></strong> (default), <code>5.0</code>, <code>5.1</code>, <code>5.2</code>, <code>5.2-gui</code></td>
+<td>Selection on Linked Mutations (SLiM): A forward population genetic simulation for studying linkage effects, such as hitchhiking, background selection, and Hill-Robertson interference.</td>
+</tr>
+<tr>
+<td><a href="https://www.sublimetext.com/" target="_blank"><code>sublime-text</code></a></td>
+<td><strong><code>3211</code></strong> (default)</td>
+<td>Text Editor</td>
+</tr>
+<tr>
+<td><a href="https://github.com/felt/tippecanoe/" target="_blank"><code>tippecanoe</code></a></td>
+<td><strong><code>1</code></strong> (default)</td>
+<td>The goal of Tippecanoe is to enable making a scale-independent view of your data, so that at any level from the entire world to a single building, you can see the density and texture of the data rather than a simplification from dropping supposedly unimportant features or clustering or aggregating them.</td>
+</tr>
+<tr>
+<td><a href="https://visit-dav.github.io/visit-website/index.html" target="_blank"><code>visit</code></a></td>
+<td><strong><code>3.3.1</code></strong> (default)</td>
+<td>visualization and data analysis tool</td>
+</tr>
+<tr>
+<td><a href="https://www.ks.uiuc.edu/Research/vmd/" target="_blank"><code>vmd</code></a></td>
+<td><code>1.9.3</code>, <strong><code>1.9.4</code></strong> (default), <code>2.0.0</code></td>
+<td>molecular visualization and data analysis tool</td>
+</tr>
+<tr>
+<td><a href="https://github.com/wxWidgets/wxWidgets" target="_blank"><code>wxwidgets</code></a></td>
+<td><strong><code>3.1.5</code></strong> (default)</td>
+<td>Cross-platform GUI library</td>
+</tr>
+</tbody>
+</table>
+<h2 id="ai-machine-learning">AI &amp; Machine Learning</h2>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Versions</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://rmehta1987.github.io/rcc-vllm/" target="_blank"><code>ai-session</code></a></td>
+<td><strong><code>0.1</code></strong> (default)</td>
+<td>Local LLM serving on RCC: start a vLLM session, get an OpenAI-compatible URL, connect a client, stop it.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/RomeroLab/alphafast" target="_blank"><code>alphafast</code></a></td>
+<td><strong><code>1.0.0</code></strong> (default)</td>
+<td>Ultra-high-throughput AlphaFold 3 inference with MMseqs2-GPU (Apptainer SIF)</td>
+</tr>
+<tr>
+<td><a href="https://github.com/google-deepmind/alphafold" target="_blank"><code>alphafold</code></a></td>
+<td><code>2.0.0</code>, <code>2.2.0</code>, <strong><code>2.3.2</code></strong> (default), <code>3.0.0</code>, <code>3.0.1</code>, <code>3.0.2</code>, <code>3.0.3</code></td>
+<td>Protein structure prediction from amino-acid sequence.</td>
+</tr>
+<tr>
+<td><a href="https://docs.nvidia.com/deeplearning/cudnn/" target="_blank"><code>cudnn</code></a></td>
+<td><code>8.3.1</code>, <strong><code>9.4.0</code></strong> (default), <code>9.20.0</code>, <code>11.2</code></td>
+<td>NVIDIA GPU-accelerated library of deep neural network primitives.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/IsoNet-cryoET/IsoNet2" target="_blank"><code>isonet2</code></a></td>
+<td><strong><code>2.0.1b</code></strong> (default)</td>
+<td>Deep-learning software for simultaneous missing wedge correction, denoising, and CTF correction in cryo-electron tomography reconstructions</td>
+</tr>
+<tr>
+<td><a href="https://rmehta1987.github.io/rcc-vllm/coding/opencode/" target="_blank"><code>opencode</code></a></td>
+<td><strong><code>1.14.41</code></strong> (default)</td>
+<td>Terminal AI coding agent; pair it with an ai-session local model to code over an OpenAI-compatible URL without data leaving the cluster.</td>
+</tr>
+<tr>
+<td><a href="https://docs.anaconda.com/" target="_blank"><code>python</code></a></td>
+<td><code>2.7</code>, <code>3.8.0</code>, <code>3.11.5+gcc-13.2.0</code>, <code>3.11.9</code>, <code>3.13.11+gcc-12.2.0</code>, <code>anaconda-2019.03</code>, <code>anaconda-2020.07</code>, <code>anaconda-2020.11</code>, <code>anaconda-2021.05</code>, <strong><code>anaconda-2022.05</code></strong> (default), <code>anaconda-2023.09</code>, <code>anaconda-2024.10</code>, <code>anaconda-2025.12</code>, <code>miniforge3-4.8</code>, <code>miniforge-24.1.2</code>, <code>miniforge-25.3.0</code></td>
+<td>Python with the Anaconda distribution of scientific packages.</td>
+</tr>
+<tr>
+<td><a href="https://pytorch.org/docs/" target="_blank"><code>pytorch</code></a></td>
+<td><strong><code>1.10</code></strong> (default)</td>
+<td>Deep learning framework with GPU acceleration.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/RosettaCommons/RFdiffusion" target="_blank"><code>rfdiffusion</code></a></td>
+<td><strong><code>1.1.0</code></strong> (default)</td>
+<td>Open source method for protein structure generation, with or without conditional information (a motif, target etc).</td>
+</tr>
+<tr>
+<td><a href="https://pypi.org/project/slurmate/" target="_blank"><code>slurmate</code></a></td>
+<td><strong><code>0.8.0</code></strong> (default)</td>
+<td>Interactive TUI wizard for Slurm sbatch scripts, plus read-only cluster queries for AI agents</td>
+</tr>
+<tr>
+<td><a href="https://developer.nvidia.com/tensorrt" target="_blank"><code>tensorrt</code></a></td>
+<td><strong><code>10.15.1</code></strong> (default)</td>
+<td>High-performance deep learning inference optimizer and runtime</td>
+</tr>
+<tr>
+<td><a href="https://tomotwin-cryoet.readthedocs.io" target="_blank"><code>tomotwin</code></a></td>
+<td><strong><code>0.9.1.2</code></strong> (default)</td>
+<td>Deep metric learning particle picking for cryo-electron tomograms, with the napari-tomotwin plugin for interactive picking</td>
+</tr>
+</tbody>
+</table>
+<h2 id="mathematics-statistics">Mathematics &amp; Statistics</h2>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Versions</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://developer.nvidia.com/cutensor" target="_blank"><code>cutensor</code></a></td>
+<td><strong><code>2.5.0</code></strong> (default)</td>
+<td>CUDA tensor algebra library</td>
+</tr>
+<tr>
+<td><a href="https://github.com/NVIDIA/cutlass" target="_blank"><code>cutlass</code></a></td>
+<td><strong><code>4.4.2</code></strong> (default)</td>
+<td>CUDA Templates for Linear Algebra Subroutines</td>
+</tr>
+<tr>
+<td><a href="http://eigen.tuxfamily.org" target="_blank"><code>eigen</code></a></td>
+<td><strong><code>3.4</code></strong> (default)</td>
+<td>C++ template library for linear algebra: matrices, vectors, numerical solvers, and related algorithms.</td>
+</tr>
+<tr>
+<td><a href="http://www.fftw.org" target="_blank"><code>fftw3</code></a></td>
+<td><strong><code>3.3.9</code></strong> (default)</td>
+<td>FFTW is a C subroutine library for computing the discrete Fourier transform (DFT) in one or more dimensions, of arbitrary input size, and of both real and complex data (as well as of even/odd data</td>
+</tr>
+<tr>
+<td><code>gemma</code></td>
+<td><strong><code>0.98.5</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><code>gephi</code></td>
+<td><strong><code>0.9</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><code>gis</code></td>
+<td><strong><code>R-4.2.1</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><a href="https://www.gnu.org/software/gsl" target="_blank"><code>gsl</code></a></td>
+<td><code>2.5</code>, <code>2.6</code>, <strong><code>2.7</code></strong> (default)</td>
+<td>The GNU scientific library</td>
+</tr>
+<tr>
+<td><code>gurobi</code></td>
+<td><strong><code>9.1</code></strong> (default), <code>11.0</code>, <code>13.0</code></td>
+<td>optimzation solver</td>
+</tr>
+<tr>
+<td><a href="http://mcmc-jags.sourceforge.net" target="_blank"><code>jags</code></a></td>
+<td><strong><code>4.3.1</code></strong> (default), <code>4.3.2</code></td>
+<td>JAGS is Just Another Gibbs Sampler. It is a program for the statistical analysis of Bayesian hierarchical models by Markov Chain Monte Carlo.</td>
+</tr>
+<tr>
+<td><a href="https://www.artelys.com/solvers/knitro/" target="_blank"><code>knitro</code></a></td>
+<td><strong><code>12.1</code></strong> (default)</td>
+<td>solver for nonliner optimzation</td>
+</tr>
+<tr>
+<td><code>levmar</code></td>
+<td><strong><code>2.6</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><code>libmatheval</code></td>
+<td><strong><code>1.1</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><a href="https://icl.utk.edu/magma/" target="_blank"><code>magma</code></a></td>
+<td><strong><code>2.9.0</code></strong> (default)</td>
+<td>Dense linear algebra on heterogeneous CPU-GPU systems</td>
+</tr>
+<tr>
+<td><a href="http://www.wolfram.com/mathematica/" target="_blank"><code>mathematica</code></a></td>
+<td><strong><code>12.3</code></strong> (default), <code>13.0</code>, <code>13.1</code></td>
+<td>symbolic mathematical software</td>
+</tr>
+<tr>
+<td><a href="https://www.intel.com/content/www/us/en/developer/tools/oneapi/onemkl.html" target="_blank"><code>mkl</code></a></td>
+<td><code>2018.up4</code>, <code>2020.up1</code>, <code>2022.0</code>, <strong><code>2023.1</code></strong> (default), <code>2024.2</code>, <code>2025.3</code></td>
+<td>Optimized math library for linear algebra, Fast Fourier Transforms and random number generators</td>
+</tr>
+<tr>
+<td><a href="http://www.openblas.net" target="_blank"><code>openblas</code></a></td>
+<td><strong><code>0.2.19</code></strong> (default), <code>0.3.13</code>, <code>0.3.29</code>, <code>0.3.32</code></td>
+<td>Optimized BLAS library based on GotoBLAS2.</td>
+</tr>
+<tr>
+<td><code>pari</code></td>
+<td><strong><code>2.15.3</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><a href="https://www.r-project.org/" target="_blank"><code>R</code></a></td>
+<td><code>3.6.3</code>, <code>4.0.3</code>, <code>4.1.0</code>, <code>4.2.0</code>, <code>4.2.1</code>, <code>4.2.1-no-openblas</code>, <code>4.2.2</code>, <code>4.2.3</code>, <code>4.3.1</code>, <code>4.3.3</code>, <strong><code>4.4.1</code></strong> (default), <code>4.4.1+oneapi-2024.2.0</code>, <code>4.4.2+gcc-13.2.0</code>, <code>4.5.1</code>, <code>4.5.3</code>, <code>4.6.0</code>, <code>4.6.2</code></td>
+<td>Language and environment for statistical computing and graphics.</td>
+</tr>
+<tr>
+<td><a href="https://posit.co/products/open-source/rstudio/" target="_blank"><code>rstudio</code></a></td>
+<td><strong><code>1.4</code></strong> (default), <code>2023.12</code>, <code>2026.01.1+403</code></td>
+<td>Integrated development environment for R.</td>
+</tr>
+<tr>
+<td><code>rstudio-server</code></td>
+<td><strong><code>2023.12.0+gcc-12.2.0</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><a href="https://documentation.sas.com/" target="_blank"><code>sas</code></a></td>
+<td><strong><code>9.4</code></strong> (default)</td>
+<td>Statistical analysis and data management software.</td>
+</tr>
+<tr>
+<td><a href="https://www.stata.com/" target="_blank"><code>stata</code></a></td>
+<td><strong><code>16</code></strong> (default), <code>18</code>, <code>19</code></td>
+<td>Statistical software for data management, analysis and graphics.</td>
+</tr>
+<tr>
+<td><a href="https://services.healthtech.dtu.dk/service.php?TMHMM-2.0" target="_blank"><code>tmhmm</code></a></td>
+<td><strong><code>2.0</code></strong> (default)</td>
+<td>A tool for prediction of transmembrane helices in proteins</td>
+</tr>
+</tbody>
+</table>
+<h2 id="data-databases">Data &amp; Databases</h2>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Versions</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://arrow.apache.org/" target="_blank"><code>arrow</code></a></td>
+<td><strong><code>17.0.0+gcc-12.2.0</code></strong> (default)</td>
+<td>Apache Arrow with Parquet support for GeoParquet</td>
+</tr>
+<tr>
+<td><a href="http://heasarc.gsfc.nasa.gov/fitsio/" target="_blank"><code>cfitsio</code></a></td>
+<td><code>3.490</code>, <strong><code>4.2.0</code></strong> (default)</td>
+<td>CFITSIO is a library of C and Fortran subroutines for reading and writing data files in FITS (Flexible Image Transport System) data format.</td>
+</tr>
+<tr>
+<td><a href="http://curl.haxx.se" target="_blank"><code>curl</code></a></td>
+<td><strong><code>7.79.1</code></strong> (default)</td>
+<td>Command-line tool and library for transferring data with URLs.</td>
+</tr>
+<tr>
+<td><code>gnuplot</code></td>
+<td><strong><code>5.4.2</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><code>gurobi</code></td>
+<td><strong><code>9.1</code></strong> (default), <code>11.0</code>, <code>13.0</code></td>
+<td>optimzation solver</td>
+</tr>
+<tr>
+<td><a href="http://www.hdfgroup.org/HDF5" target="_blank"><code>hdf5</code></a></td>
+<td><code>1.8.16+intelmpi-5.1+intel-16.0</code>, <strong><code>1.12.0</code></strong> (default), <code>1.12.0+intelmpi-2019.up7+intel-19.1.1</code>, <code>1.14.3</code>, <code>1.14.3+nvhpc-23.11</code>, <code>1.14.3+oneapi-2023.1</code>, <code>1.14.4+gcc-12.2.0</code>, <code>2.1.1+oneapi-2025.3</code></td>
+<td>Library and file format to manage, process, and store heterogeneous data.</td>
+</tr>
+<tr>
+<td><code>hdf5-nvhpc</code></td>
+<td><strong><code>1.14.3+nvhpc-23.11</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><a href="http://mcmc-jags.sourceforge.net" target="_blank"><code>jags</code></a></td>
+<td><strong><code>4.3.1</code></strong> (default), <code>4.3.2</code></td>
+<td>JAGS is Just Another Gibbs Sampler. It is a program for the statistical analysis of Bayesian hierarchical models by Markov Chain Monte Carlo.</td>
+</tr>
+<tr>
+<td><a href="https://julialang.org/" target="_blank"><code>julia</code></a></td>
+<td><code>1.5.3</code>, <code>1.6.2</code>, <code>1.7.3</code>, <strong><code>1.9.0</code></strong> (default), <code>1.10.2</code>, <code>1.12.5</code></td>
+<td>High-performance language for technical and numerical computing.</td>
+</tr>
+<tr>
+<td><a href="https://www.artelys.com/solvers/knitro/" target="_blank"><code>knitro</code></a></td>
+<td><strong><code>12.1</code></strong> (default)</td>
+<td>solver for nonliner optimzation</td>
+</tr>
+<tr>
+<td><code>libmatheval</code></td>
+<td><strong><code>1.1</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><code>libxml2</code></td>
+<td><strong><code>2.9</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><a href="https://www.mathworks.com/help/matlab/" target="_blank"><code>matlab</code></a></td>
+<td><code>2020b</code>, <code>2021b</code>, <code>2022a</code>, <code>2022b</code>, <strong><code>2023a</code></strong> (default)</td>
+<td>Numerical computing environment and language for algorithm development and data analysis.</td>
+</tr>
+<tr>
+<td><a href="https://www.mongodb.com/" target="_blank"><code>mongodb</code></a></td>
+<td><code>6.0</code>, <strong><code>7.0.12</code></strong> (default)</td>
+<td>Cross-platform document-oriented database program</td>
+</tr>
+<tr>
+<td><a href="http://www.mysql.com" target="_blank"><code>mysql</code></a></td>
+<td><strong><code>5.7</code></strong> (default)</td>
+<td>MySQL database server</td>
+</tr>
+<tr>
+<td><a href="https://www.unidata.ucar.edu/software/netcdf/" target="_blank"><code>netcdf</code></a></td>
+<td><strong><code>4.7+intelmpi-2019.up7+intel-19.1.1</code></strong> (default), <code>4.9.2+gcc-12.2.0</code>, <code>4.9.3+oneapi-2023.1</code></td>
+<td>Libraries and tools for array-oriented scientific data, widely used for climate and ocean data.</td>
+</tr>
+<tr>
+<td><a href="http://www.unidata.ucar.edu/downloads/netcdf/index.jsp" target="_blank"><code>netcdf-fortran</code></a></td>
+<td><strong><code>4.6.1+openmpi-5.0.2+gcc-12.2.0</code></strong> (default), <code>4.6.2+oneapi-2023.1</code></td>
+<td>Fortran bindings for netcdf (GNU compiled)</td>
+</tr>
+<tr>
+<td><a href="http://openbabel.org" target="_blank"><code>openbabel</code></a></td>
+<td><code>2.4</code>, <strong><code>3.3.1</code></strong> (default)</td>
+<td>toolbox for using chemical data</td>
+</tr>
+<tr>
+<td><a href="https://parallel-netcdf.github.io" target="_blank"><code>pnetcdf</code></a></td>
+<td><strong><code>1.12.3</code></strong> (default)</td>
+<td>High-performance parallel I/O library for access format compatibility with Unidata's NetCDF.</td>
+</tr>
+<tr>
+<td><code>postgresql</code></td>
+<td><code>10.6</code>, <strong><code>13.3</code></strong> (default), <code>16.0+gcc-12.2.0</code>, <code>18.3+gcc-12.2.0</code></td>
+<td>open source object-relational database system that uses and extends the SQL language combined with many features that safely store and scale complicated data workloads.</td>
+</tr>
+<tr>
+<td><a href="http://www.praat.org" target="_blank"><code>praat</code></a></td>
+<td><strong><code>6.4.27</code></strong> (default)</td>
+<td>Praat: doing phonetics by computer</td>
+</tr>
+<tr>
+<td><code>protobuf</code></td>
+<td><strong><code>3.6.1</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><a href="https://docs.anaconda.com/" target="_blank"><code>python</code></a></td>
+<td><code>2.7</code>, <code>3.8.0</code>, <code>3.11.5+gcc-13.2.0</code>, <code>3.11.9</code>, <code>3.13.11+gcc-12.2.0</code>, <code>anaconda-2019.03</code>, <code>anaconda-2020.07</code>, <code>anaconda-2020.11</code>, <code>anaconda-2021.05</code>, <strong><code>anaconda-2022.05</code></strong> (default), <code>anaconda-2023.09</code>, <code>anaconda-2024.10</code>, <code>anaconda-2025.12</code>, <code>miniforge3-4.8</code>, <code>miniforge-24.1.2</code>, <code>miniforge-25.3.0</code></td>
+<td>Python with the Anaconda distribution of scientific packages.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/stachenov/quazip" target="_blank"><code>quazip</code></a></td>
+<td><strong><code>1.0.0</code></strong> (default)</td>
+<td>QuaZIP is the C++ wrapper for Gilles Vollant's ZIP/UNZIP package (AKA Minizip) using Trolltech's Qt library.</td>
+</tr>
+<tr>
+<td><a href="https://www.r-project.org/" target="_blank"><code>R</code></a></td>
+<td><code>3.6.3</code>, <code>4.0.3</code>, <code>4.1.0</code>, <code>4.2.0</code>, <code>4.2.1</code>, <code>4.2.1-no-openblas</code>, <code>4.2.2</code>, <code>4.2.3</code>, <code>4.3.1</code>, <code>4.3.3</code>, <strong><code>4.4.1</code></strong> (default), <code>4.4.1+oneapi-2024.2.0</code>, <code>4.4.2+gcc-13.2.0</code>, <code>4.5.1</code>, <code>4.5.3</code>, <code>4.6.0</code>, <code>4.6.2</code></td>
+<td>Language and environment for statistical computing and graphics.</td>
+</tr>
+<tr>
+<td><a href="https://root.cern.ch" target="_blank"><code>ROOT</code></a></td>
+<td><strong><code>6.28.02</code></strong> (default)</td>
+<td>An object oriented framework for large scale data analysis</td>
+</tr>
+<tr>
+<td><a href="https://posit.co/products/open-source/rstudio/" target="_blank"><code>rstudio</code></a></td>
+<td><strong><code>1.4</code></strong> (default), <code>2023.12</code>, <code>2026.01.1+403</code></td>
+<td>Integrated development environment for R.</td>
+</tr>
+<tr>
+<td><a href="https://documentation.sas.com/" target="_blank"><code>sas</code></a></td>
+<td><strong><code>9.4</code></strong> (default)</td>
+<td>Statistical analysis and data management software.</td>
+</tr>
+<tr>
+<td><a href="https://spark.apache.org" target="_blank"><code>spark</code></a></td>
+<td><strong><code>3.3.2</code></strong> (default)</td>
+<td>Apache Spark is a fast and general engine for large-scale data processing.</td>
+</tr>
+<tr>
+<td><a href="https://www.gaia-gis.it/fossil/libspatialite/" target="_blank"><code>spatialite</code></a></td>
+<td><strong><code>5.1.0+gcc-12.2.0</code></strong> (default)</td>
+<td>SpatiaLite 5.1.0 – spatial extension for SQLite</td>
+</tr>
+<tr>
+<td><a href="https://www.sqlite.org/" target="_blank"><code>sqlite</code></a></td>
+<td><code>3.36.0</code>, <strong><code>3460100+gcc-12.2.0</code></strong> (default)</td>
+<td>SQLite database engine with geospatial extensions enabled</td>
+</tr>
+<tr>
+<td><a href="https://tiledb.com/" target="_blank"><code>tiledb</code></a></td>
+<td><strong><code>2.26.0+gcc-12.2.0</code></strong> (default)</td>
+<td>TileDB - Multi-dimensional array storage engine for geospatial data</td>
+</tr>
+<tr>
+<td><a href="http://xerces.apache.org/xerces-c/" target="_blank"><code>xerces</code></a></td>
+<td><strong><code>3.1.4</code></strong> (default)</td>
+<td>validating XML parser written in C++</td>
+</tr>
+<tr>
+<td><code>zlib</code></td>
+<td><strong><code>1.2</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><a href="https://facebook.github.io/zstd/" target="_blank"><code>zstd</code></a></td>
+<td><strong><code>1.5.6</code></strong> (default)</td>
+<td>Zstandard - Fast real-time compression algorithm</td>
+</tr>
+</tbody>
+</table>
+<h2 id="compilers-languages">Compilers &amp; Languages</h2>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Versions</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.boost.org" target="_blank"><code>boost</code></a></td>
+<td><strong><code>1.75.0</code></strong> (default)</td>
+<td>peer-reviewed portable C++ source libraries</td>
+</tr>
+<tr>
+<td><a href="http://clang.llvm.org/" target="_blank"><code>clang</code></a></td>
+<td><strong><code>13.0.0</code></strong> (default)</td>
+<td>C compiler from LLVM project</td>
+</tr>
+<tr>
+<td><a href="https://docs.nvidia.com/cuda/" target="_blank"><code>cuda</code></a></td>
+<td><code>10.2</code>, <code>11.2</code>, <code>11.3</code>, <code>11.5</code>, <strong><code>11.7</code></strong> (default), <code>11.8</code>, <code>12.0</code>, <code>12.1</code>, <code>12.2</code>, <code>12.3</code>, <code>12.4</code>, <code>12.5</code>, <code>12.6</code>, <code>12.8</code>, <code>12.9</code>, <code>13.2</code></td>
+<td>NVIDIA compilers and libraries for GPU programming.</td>
+</tr>
+<tr>
+<td><a href="https://docs.nvidia.com/deeplearning/cudnn/" target="_blank"><code>cudnn</code></a></td>
+<td><code>8.3.1</code>, <strong><code>9.4.0</code></strong> (default), <code>9.20.0</code>, <code>11.2</code></td>
+<td>NVIDIA GPU-accelerated library of deep neural network primitives.</td>
+</tr>
+<tr>
+<td><a href="http://eigen.tuxfamily.org" target="_blank"><code>eigen</code></a></td>
+<td><strong><code>3.4</code></strong> (default)</td>
+<td>C++ template library for linear algebra: matrices, vectors, numerical solvers, and related algorithms.</td>
+</tr>
+<tr>
+<td><a href="https://eman2.org" target="_blank"><code>eman2</code></a></td>
+<td><strong><code>2.99.72</code></strong> (default)</td>
+<td>EMAN2 + SPARX + SPHIRE suite for cryo-EM/cryo-ET image processing (conda).</td>
+</tr>
+<tr>
+<td><a href="http://www.fftw.org" target="_blank"><code>fftw3</code></a></td>
+<td><strong><code>3.3.9</code></strong> (default)</td>
+<td>FFTW is a C subroutine library for computing the discrete Fourier transform (DFT) in one or more dimensions, of arbitrary input size, and of both real and complex data (as well as of even/odd data</td>
+</tr>
+<tr>
+<td><a href="https://gcc.gnu.org/onlinedocs/" target="_blank"><code>gcc</code></a></td>
+<td><code>4.9.0</code>, <code>7.4.0</code>, <code>10.2.0</code>, <code>12.2.0</code>, <code>13.2.0</code>, <strong><code>15.2.0</code></strong> (default)</td>
+<td>GNU compiler collection (C, C++, Fortran).</td>
+</tr>
+<tr>
+<td><code>go</code></td>
+<td><strong><code>1.15</code></strong> (default), <code>1.17</code>, <code>1.19</code>, <code>1.21</code></td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><a href="http://www.hdfgroup.org/HDF5" target="_blank"><code>hdf5</code></a></td>
+<td><code>1.8.16+intelmpi-5.1+intel-16.0</code>, <strong><code>1.12.0</code></strong> (default), <code>1.12.0+intelmpi-2019.up7+intel-19.1.1</code>, <code>1.14.3</code>, <code>1.14.3+nvhpc-23.11</code>, <code>1.14.3+oneapi-2023.1</code>, <code>1.14.4+gcc-12.2.0</code>, <code>2.1.1+oneapi-2025.3</code></td>
+<td>Library and file format to manage, process, and store heterogeneous data.</td>
+</tr>
+<tr>
+<td><a href="http://www.exelisvis.com/ProductsServices/IDL.aspx" target="_blank"><code>idl</code></a></td>
+<td><strong><code>8.2</code></strong> (default)</td>
+<td>scientific programming language for visualization</td>
+</tr>
+<tr>
+<td><code>intel</code></td>
+<td><code>16.0</code>, <code>18.0.5</code>, <code>19.1.1</code>, <strong><code>2022.0</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><a href="https://www.intel.com/content/www/us/en/developer/tools/oneapi/mpi-library.html" target="_blank"><code>intelmpi</code></a></td>
+<td><code>5.1+intel-16.0</code>, <code>2018.up4</code>, <code>2018.up4+intel-18.0.5</code>, <code>2019.up7</code>, <code>2019.up7+intel-19.1.1</code>, <code>2021.5</code>, <strong><code>2021.5+intel-2022.0</code></strong> (default)</td>
+<td>Intel's MPI library, paired with the Intel compilers.</td>
+</tr>
+<tr>
+<td><a href="https://www.oracle.com/java" target="_blank"><code>java</code></a></td>
+<td><code>15.0.2</code>, <code>17.0.10</code>, <code>21.0</code>, <strong><code>25.0.3</code></strong> (default)</td>
+<td>Java programming language and development platform.</td>
+</tr>
+<tr>
+<td><a href="https://julialang.org/" target="_blank"><code>julia</code></a></td>
+<td><code>1.5.3</code>, <code>1.6.2</code>, <code>1.7.3</code>, <strong><code>1.9.0</code></strong> (default), <code>1.10.2</code>, <code>1.12.5</code></td>
+<td>High-performance language for technical and numerical computing.</td>
+</tr>
+<tr>
+<td><a href="http://libpng.sourceforge.net/index.html" target="_blank"><code>libpng</code></a></td>
+<td><code>1.2</code>, <code>1.5</code>, <strong><code>1.6</code></strong> (default)</td>
+<td>Reference library for supporting the Portable Network Graphics (PNG) format.</td>
+</tr>
+<tr>
+<td><a href="http://www.wolfram.com/mathematica/" target="_blank"><code>mathematica</code></a></td>
+<td><strong><code>12.3</code></strong> (default), <code>13.0</code>, <code>13.1</code></td>
+<td>symbolic mathematical software</td>
+</tr>
+<tr>
+<td><a href="https://www.mathworks.com/help/matlab/" target="_blank"><code>matlab</code></a></td>
+<td><code>2020b</code>, <code>2021b</code>, <code>2022a</code>, <code>2022b</code>, <strong><code>2023a</code></strong> (default)</td>
+<td>Numerical computing environment and language for algorithm development and data analysis.</td>
+</tr>
+<tr>
+<td><a href="https://www.mpich.org/" target="_blank"><code>mpich</code></a></td>
+<td><code>3.2.1</code>, <code>3.4.3+gcc-10.2.0</code>, <code>4.1.2+gcc-10.2.0</code>, <code>4.1.2+gcc-12.2.0</code>, <strong><code>5.0.0</code></strong> (default)</td>
+<td>A High Performance Message Passing Library</td>
+</tr>
+<tr>
+<td><a href="https://www.nasm.us/" target="_blank"><code>nasm</code></a></td>
+<td><strong><code>2.16.01</code></strong> (default)</td>
+<td>The Netwide Assembler (NASM) - an x86 assembler</td>
+</tr>
+<tr>
+<td><a href="https://www.unidata.ucar.edu/software/netcdf/" target="_blank"><code>netcdf</code></a></td>
+<td><strong><code>4.7+intelmpi-2019.up7+intel-19.1.1</code></strong> (default), <code>4.9.2+gcc-12.2.0</code>, <code>4.9.3+oneapi-2023.1</code></td>
+<td>Libraries and tools for array-oriented scientific data, widely used for climate and ocean data.</td>
+</tr>
+<tr>
+<td><a href="http://www.unidata.ucar.edu/downloads/netcdf/index.jsp" target="_blank"><code>netcdf-fortran</code></a></td>
+<td><strong><code>4.6.1+openmpi-5.0.2+gcc-12.2.0</code></strong> (default), <code>4.6.2+oneapi-2023.1</code></td>
+<td>Fortran bindings for netcdf (GNU compiled)</td>
+</tr>
+<tr>
+<td><code>node</code></td>
+<td><strong><code>24.2</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><a href="https://www.intel.com/content/www/us/en/developer/tools/oneapi/hpc-toolkit.html" target="_blank"><code>oneapi</code></a></td>
+<td><code>2023.1</code>, <code>2024.0</code>, <code>2024.2</code>, <code>2025.2</code>, <strong><code>2025.3</code></strong> (default)</td>
+<td>Toolkit for developing HPC applications</td>
+</tr>
+<tr>
+<td><a href="https://rmehta1987.github.io/rcc-vllm/coding/opencode/" target="_blank"><code>opencode</code></a></td>
+<td><strong><code>1.14.41</code></strong> (default)</td>
+<td>Terminal AI coding agent; pair it with an ai-session local model to code over an OpenAI-compatible URL without data leaving the cluster.</td>
+</tr>
+<tr>
+<td><code>opencv</code></td>
+<td><strong><code>4.0</code></strong> (default)</td>
+<td>open-source computer vision library</td>
+</tr>
+<tr>
+<td><a href="https://docs.open-mpi.org/" target="_blank"><code>openmpi</code></a></td>
+<td><code>2.1.5</code>, <code>2.1.6</code>, <code>3.1.3</code>, <code>3.1.4</code>, <code>4.1.0</code>, <code>4.1.1</code>, <code>4.1.2+gcc-7.4.0</code>, <code>4.1.2+gcc-10.2.0</code>, <code>4.1.8</code>, <strong><code>5.0.2</code></strong> (default), <code>5.0.2+gcc-12.2.0</code></td>
+<td>Open-source MPI implementation for parallel applications.</td>
+</tr>
+<tr>
+<td><a href="http://www.open-mpi.org" target="_blank"><code>openmpi-cuda-aware</code></a></td>
+<td><strong><code>4.1.1</code></strong> (default), <code>4.1.2</code>, <code>4.1.2+cuda-12.2</code></td>
+<td>high performance Message Passing Interface library built with CUDA support</td>
+</tr>
+<tr>
+<td><a href="https://www.perl.org/" target="_blank"><code>perl</code></a></td>
+<td><code>5.34.0</code>, <strong><code>5.40.2</code></strong> (default)</td>
+<td>high-level, interpreted, general-purpose programming language originally developed for text manipulation</td>
+</tr>
+<tr>
+<td><a href="https://github.com/SSAGESLabs/PySAGES" target="_blank"><code>pysages</code></a></td>
+<td><strong><code>0.4.0</code></strong> (default)</td>
+<td>Python package for advanced sampling in molecular simulation with GPU support</td>
+</tr>
+<tr>
+<td><a href="https://docs.anaconda.com/" target="_blank"><code>python</code></a></td>
+<td><code>2.7</code>, <code>3.8.0</code>, <code>3.11.5+gcc-13.2.0</code>, <code>3.11.9</code>, <code>3.13.11+gcc-12.2.0</code>, <code>anaconda-2019.03</code>, <code>anaconda-2020.07</code>, <code>anaconda-2020.11</code>, <code>anaconda-2021.05</code>, <strong><code>anaconda-2022.05</code></strong> (default), <code>anaconda-2023.09</code>, <code>anaconda-2024.10</code>, <code>anaconda-2025.12</code>, <code>miniforge3-4.8</code>, <code>miniforge-24.1.2</code>, <code>miniforge-25.3.0</code></td>
+<td>Python with the Anaconda distribution of scientific packages.</td>
+</tr>
+<tr>
+<td><a href="https://pytorch.org/docs/" target="_blank"><code>pytorch</code></a></td>
+<td><strong><code>1.10</code></strong> (default)</td>
+<td>Deep learning framework with GPU acceleration.</td>
+</tr>
+<tr>
+<td><a href="https://www.r-project.org/" target="_blank"><code>R</code></a></td>
+<td><code>3.6.3</code>, <code>4.0.3</code>, <code>4.1.0</code>, <code>4.2.0</code>, <code>4.2.1</code>, <code>4.2.1-no-openblas</code>, <code>4.2.2</code>, <code>4.2.3</code>, <code>4.3.1</code>, <code>4.3.3</code>, <strong><code>4.4.1</code></strong> (default), <code>4.4.1+oneapi-2024.2.0</code>, <code>4.4.2+gcc-13.2.0</code>, <code>4.5.1</code>, <code>4.5.3</code>, <code>4.6.0</code>, <code>4.6.2</code></td>
+<td>Language and environment for statistical computing and graphics.</td>
+</tr>
+<tr>
+<td><a href="https://posit.co/products/open-source/rstudio/" target="_blank"><code>rstudio</code></a></td>
+<td><strong><code>1.4</code></strong> (default), <code>2023.12</code>, <code>2026.01.1+403</code></td>
+<td>Integrated development environment for R.</td>
+</tr>
+<tr>
+<td><code>ruby</code></td>
+<td><strong><code>2.6</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><a href="https://www.rust-lang.org" target="_blank"><code>rust</code></a></td>
+<td><code>1.92.0</code>, <strong><code>1.97.1</code></strong> (default)</td>
+<td>Rust 1.97.1 — systems programming language (rustc + cargo + clippy + rustfmt + rust-analyzer)</td>
+</tr>
+<tr>
+<td><code>scicomp</code></td>
+<td><strong><code>0.0.1</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><code>snakemake</code></td>
+<td><strong><code>8.24.1</code></strong> (default), <code>9.27.0</code></td>
+<td>Snakemake 8.24.1 workflow management system with snakemake-executor-plugin-slurm and snakemake-executor-plugin-cluster-generic for SLURM cluster execution.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/spack" target="_blank"><code>spack</code></a></td>
+<td><strong><code>0.17.0</code></strong> (default), <code>main</code></td>
+<td>package management tool designed to support multiple versions and configurations of software on a wide variety of platforms and environments</td>
+</tr>
+<tr>
+<td><a href="https://www.stata.com/" target="_blank"><code>stata</code></a></td>
+<td><strong><code>16</code></strong> (default), <code>18</code>, <code>19</code></td>
+<td>Statistical software for data management, analysis and graphics.</td>
+</tr>
+<tr>
+<td><a href="https://developer.nvidia.com/tensorrt" target="_blank"><code>tensorrt</code></a></td>
+<td><strong><code>10.15.1</code></strong> (default)</td>
+<td>High-performance deep learning inference optimizer and runtime</td>
+</tr>
+<tr>
+<td><a href="https://github.com/astral-sh/uv" target="_blank"><code>uv</code></a></td>
+<td><strong><code>latest</code></strong> (default)</td>
+<td>An extremely fast Python package installer and resolver written in Rust (Latest Version)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="parallel-computing-gpu">Parallel Computing &amp; GPU</h2>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Versions</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://ambermd.org/" target="_blank"><code>amber</code></a></td>
+<td><strong><code>20</code></strong> (default), <code>24</code>, <code>24-plumed</code></td>
+<td>Molecular dynamics suite for biomolecular simulation.</td>
+</tr>
+<tr>
+<td><a href="https://www.cesm.ucar.edu" target="_blank"><code>cesm</code></a></td>
+<td><strong><code>2.1.5</code></strong> (default), <code>2.1.5-BW1850-f19_g17-gnu-openmpi</code>, <code>2.1.5-BWma1850-f19_g17-gnu-openmpi</code>, <code>2.2.2</code>, <code>2.2.2-F2000climo-f19_g17-gnu-openmpi</code></td>
+<td>CESM 2.1.5 - Community Earth System Model</td>
+</tr>
+<tr>
+<td><a href="https://docs.nvidia.com/cuda/" target="_blank"><code>cuda</code></a></td>
+<td><code>10.2</code>, <code>11.2</code>, <code>11.3</code>, <code>11.5</code>, <strong><code>11.7</code></strong> (default), <code>11.8</code>, <code>12.0</code>, <code>12.1</code>, <code>12.2</code>, <code>12.3</code>, <code>12.4</code>, <code>12.5</code>, <code>12.6</code>, <code>12.8</code>, <code>12.9</code>, <code>13.2</code></td>
+<td>NVIDIA compilers and libraries for GPU programming.</td>
+</tr>
+<tr>
+<td><a href="https://docs.nvidia.com/deeplearning/cudnn/" target="_blank"><code>cudnn</code></a></td>
+<td><code>8.3.1</code>, <strong><code>9.4.0</code></strong> (default), <code>9.20.0</code>, <code>11.2</code></td>
+<td>NVIDIA GPU-accelerated library of deep neural network primitives.</td>
+</tr>
+<tr>
+<td><a href="https://developer.nvidia.com/cutensor" target="_blank"><code>cutensor</code></a></td>
+<td><strong><code>2.5.0</code></strong> (default)</td>
+<td>CUDA tensor algebra library</td>
+</tr>
+<tr>
+<td><a href="https://github.com/NVIDIA/cutlass" target="_blank"><code>cutlass</code></a></td>
+<td><strong><code>4.4.2</code></strong> (default)</td>
+<td>CUDA Templates for Linear Algebra Subroutines</td>
+</tr>
+<tr>
+<td><a href="http://dmtcp.sourceforge.net/" target="_blank"><code>dmtcp</code></a></td>
+<td><strong><code>2.6</code></strong> (default)</td>
+<td>Distributed MultiThreaded CheckPointing</td>
+</tr>
+<tr>
+<td><a href="https://docs.globus.org/cli/" target="_blank"><code>globus_cli</code></a></td>
+<td><strong><code>3.43.0</code></strong> (default)</td>
+<td>Globus command line interface for third-party data transfer, sharing, timers and flows</td>
+</tr>
+<tr>
+<td><a href="https://globus-compute.readthedocs.io/" target="_blank"><code>globus_compute</code></a></td>
+<td><strong><code>2.31.0</code></strong> (default)</td>
+<td>Globus Compute SDK and Endpoint tools for remote function execution</td>
+</tr>
+<tr>
+<td><a href="https://community.nanoporetech.com/docs/prepare/library_prep_protocols/Guppy-protocol/v/gpb_2003_v1_revat_14dec2018" target="_blank"><code>guppy</code></a></td>
+<td><strong><code>6.5</code></strong> (default)</td>
+<td>Nanopore Guppy is a data processing toolkit that contains the Oxford Nanopore Technologies’ basecalling algorithms, and several bioinformatic post-processing features.</td>
+</tr>
+<tr>
+<td><a href="http://www.hdfgroup.org/HDF5" target="_blank"><code>hdf5</code></a></td>
+<td><code>1.8.16+intelmpi-5.1+intel-16.0</code>, <strong><code>1.12.0</code></strong> (default), <code>1.12.0+intelmpi-2019.up7+intel-19.1.1</code>, <code>1.14.3</code>, <code>1.14.3+nvhpc-23.11</code>, <code>1.14.3+oneapi-2023.1</code>, <code>1.14.4+gcc-12.2.0</code>, <code>2.1.1+oneapi-2025.3</code></td>
+<td>Library and file format to manage, process, and store heterogeneous data.</td>
+</tr>
+<tr>
+<td><code>hdf5-nvhpc</code></td>
+<td><strong><code>1.14.3+nvhpc-23.11</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><code>intel</code></td>
+<td><code>16.0</code>, <code>18.0.5</code>, <code>19.1.1</code>, <strong><code>2022.0</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><a href="https://www.intel.com/content/www/us/en/developer/tools/oneapi/mpi-library.html" target="_blank"><code>intelmpi</code></a></td>
+<td><code>5.1+intel-16.0</code>, <code>2018.up4</code>, <code>2018.up4+intel-18.0.5</code>, <code>2019.up7</code>, <code>2019.up7+intel-19.1.1</code>, <code>2021.5</code>, <strong><code>2021.5+intel-2022.0</code></strong> (default)</td>
+<td>Intel's MPI library, paired with the Intel compilers.</td>
+</tr>
+<tr>
+<td><a href="https://icl.utk.edu/magma/" target="_blank"><code>magma</code></a></td>
+<td><strong><code>2.9.0</code></strong> (default)</td>
+<td>Dense linear algebra on heterogeneous CPU-GPU systems</td>
+</tr>
+<tr>
+<td><a href="https://www.mpich.org/" target="_blank"><code>mpich</code></a></td>
+<td><code>3.2.1</code>, <code>3.4.3+gcc-10.2.0</code>, <code>4.1.2+gcc-10.2.0</code>, <code>4.1.2+gcc-12.2.0</code>, <strong><code>5.0.0</code></strong> (default)</td>
+<td>A High Performance Message Passing Library</td>
+</tr>
+<tr>
+<td><a href="https://www.mpich.org/" target="_blank"><code>mpich-intel</code></a></td>
+<td><strong><code>4.1.2</code></strong> (default)</td>
+<td>A High Performance Message Passing Library</td>
+</tr>
+<tr>
+<td><a href="http://mvapich.cse.ohio-state.edu/userguide/gdr" target="_blank"><code>mvapich-gdr</code></a></td>
+<td><strong><code>2.3.5</code></strong> (default)</td>
+<td>A CUDA-aware Message Passing Library that supports GPUDirect RDMA technology</td>
+</tr>
+<tr>
+<td><a href="https://developer.nvidia.com/nccl" target="_blank"><code>nccl</code></a></td>
+<td><strong><code>2.29.7</code></strong> (default)</td>
+<td>Optimized primitives for collective multi-GPU communication</td>
+</tr>
+<tr>
+<td><a href="https://docs.nvidia.com/hpc-sdk/" target="_blank"><code>nvhpc</code></a></td>
+<td><code>20.9</code>, <code>20.11</code>, <code>21.7</code>, <code>22.7</code>, <code>22.11</code>, <code>23.3</code>, <code>23.11</code>, <strong><code>24.1</code></strong> (default), <code>26.1</code></td>
+<td>NVIDIA compilers (nvc, nvc++, nvfortran) with OpenACC, CUDA Fortran and GPU math libraries.</td>
+</tr>
+<tr>
+<td><a href="https://www.intel.com/content/www/us/en/developer/tools/oneapi/hpc-toolkit.html" target="_blank"><code>oneapi</code></a></td>
+<td><code>2023.1</code>, <code>2024.0</code>, <code>2024.2</code>, <code>2025.2</code>, <strong><code>2025.3</code></strong> (default)</td>
+<td>Toolkit for developing HPC applications</td>
+</tr>
+<tr>
+<td><a href="https://docs.open-mpi.org/" target="_blank"><code>openmpi</code></a></td>
+<td><code>2.1.5</code>, <code>2.1.6</code>, <code>3.1.3</code>, <code>3.1.4</code>, <code>4.1.0</code>, <code>4.1.1</code>, <code>4.1.2+gcc-7.4.0</code>, <code>4.1.2+gcc-10.2.0</code>, <code>4.1.8</code>, <strong><code>5.0.2</code></strong> (default), <code>5.0.2+gcc-12.2.0</code></td>
+<td>Open-source MPI implementation for parallel applications.</td>
+</tr>
+<tr>
+<td><a href="http://www.open-mpi.org" target="_blank"><code>openmpi-cuda-aware</code></a></td>
+<td><strong><code>4.1.1</code></strong> (default), <code>4.1.2</code>, <code>4.1.2+cuda-12.2</code></td>
+<td>high performance Message Passing Interface library built with CUDA support</td>
+</tr>
+<tr>
+<td><code>parallel</code></td>
+<td><strong><code>latest</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><a href="https://github.com/SSAGESLabs/PySAGES" target="_blank"><code>pysages</code></a></td>
+<td><strong><code>0.4.0</code></strong> (default)</td>
+<td>Python package for advanced sampling in molecular simulation with GPU support</td>
+</tr>
+<tr>
+<td><a href="https://pytorch.org/docs/" target="_blank"><code>pytorch</code></a></td>
+<td><strong><code>1.10</code></strong> (default)</td>
+<td>Deep learning framework with GPU acceleration.</td>
+</tr>
+<tr>
+<td><a href="https://pypi.org/project/rapidu/" target="_blank"><code>rapidu</code></a></td>
+<td><strong><code>0.6.0</code></strong> (default)</td>
+<td>A much faster du that tells you why your quota is full</td>
+</tr>
+<tr>
+<td><code>scicomp</code></td>
+<td><strong><code>0.0.1</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><a href="https://github.com/rcc-uchicago/skyway/tree/v2.2" target="_blank"><code>skyway</code></a></td>
+<td><code>2.0.0</code>, <code>2.1.0</code>, <strong><code>2.2.0</code></strong> (default)</td>
+<td>flexible tool to burst computing workloads to cloud platforms</td>
+</tr>
+<tr>
+<td><a href="https://github.com/rccUser001/slurm_monitor" target="_blank"><code>slurm_monitor</code></a></td>
+<td><strong><code>1.0</code></strong> (default)</td>
+<td>Per-job resource waste analyzer for Slurm HPC clusters</td>
+</tr>
+<tr>
+<td><a href="https://pypi.org/project/slurmate/" target="_blank"><code>slurmate</code></a></td>
+<td><strong><code>0.8.0</code></strong> (default)</td>
+<td>Interactive TUI wizard for Slurm sbatch scripts, plus read-only cluster queries for AI agents</td>
+</tr>
+<tr>
+<td><a href="https://pypi.org/project/slurmpast/" target="_blank"><code>slurmpast</code></a></td>
+<td><strong><code>0.9.0</code></strong> (default)</td>
+<td>Post-mortem dashboard for finished Slurm jobs: why they failed, and what to request next time</td>
+</tr>
+<tr>
+<td><a href="https://pypi.org/project/slurmwatch/" target="_blank"><code>slurmwatch</code></a></td>
+<td><strong><code>1.2.4</code></strong> (default)</td>
+<td>Live, process-isolated node-local hardware telemetry (CPU/memory/GPU) TUI for active Slurm jobs</td>
+</tr>
+<tr>
+<td><a href="https://github.com/spack" target="_blank"><code>spack</code></a></td>
+<td><strong><code>0.17.0</code></strong> (default), <code>main</code></td>
+<td>package management tool designed to support multiple versions and configurations of software on a wide variety of platforms and environments</td>
+</tr>
+<tr>
+<td><a href="https://spark.apache.org" target="_blank"><code>spark</code></a></td>
+<td><strong><code>3.3.2</code></strong> (default)</td>
+<td>Apache Spark is a fast and general engine for large-scale data processing.</td>
+</tr>
+<tr>
+<td><a href="https://developer.nvidia.com/tensorrt" target="_blank"><code>tensorrt</code></a></td>
+<td><strong><code>10.15.1</code></strong> (default)</td>
+<td>High-performance deep learning inference optimizer and runtime</td>
+</tr>
+<tr>
+<td><a href="https://tomotwin-cryoet.readthedocs.io" target="_blank"><code>tomotwin</code></a></td>
+<td><strong><code>0.9.1.2</code></strong> (default)</td>
+<td>Deep metric learning particle picking for cryo-electron tomograms, with the napari-tomotwin plugin for interactive picking</td>
+</tr>
+<tr>
+<td><a href="https://github.com/openucx/ucx" target="_blank"><code>ucx-cuda</code></a></td>
+<td><strong><code>1.11.0</code></strong> (default), <code>1.11.2</code>, <code>1.15.0+gcc-12.2.0</code>, <code>1.19.0+gcc-12.2.0</code></td>
+<td>optimized production proven-communication framework for modern, high-bandwidth and low-latency network</td>
+</tr>
+</tbody>
+</table>
+<h2 id="development-tools-libraries">Development Tools &amp; Libraries</h2>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Versions</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://rmehta1987.github.io/rcc-vllm/" target="_blank"><code>ai-session</code></a></td>
+<td><strong><code>0.1</code></strong> (default)</td>
+<td>Local LLM serving on RCC: start a vLLM session, get an OpenAI-compatible URL, connect a client, stop it.</td>
+</tr>
+<tr>
+<td><a href="https://apptainer.org/docs/" target="_blank"><code>apptainer</code></a></td>
+<td><code>1.1.4</code>, <code>1.2.4</code>, <strong><code>1.4.1</code></strong> (default)</td>
+<td>Container runtime for HPC; runs Docker and SIF images without root.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/sstephenson/bats" target="_blank"><code>bats</code></a></td>
+<td><strong><code>latest</code></strong> (default)</td>
+<td>TAP compliant testing framework for bash</td>
+</tr>
+<tr>
+<td><a href="https://bazel.build" target="_blank"><code>bazel</code></a></td>
+<td><strong><code>4.2.1</code></strong> (default)</td>
+<td>Bazel is an open-source build and test tool similar to Make, Maven, and Gradle. It uses a human-readable, high-level build language. Bazel supports projects in multiple languages and builds outputs for multiple platforms.</td>
+</tr>
+<tr>
+<td><a href="https://www.boost.org" target="_blank"><code>boost</code></a></td>
+<td><strong><code>1.75.0</code></strong> (default)</td>
+<td>peer-reviewed portable C++ source libraries</td>
+</tr>
+<tr>
+<td><a href="https://www.10xgenomics.com/support/software/cell-ranger/downloads/cr-ref-build-steps" target="_blank"><code>cellranger-reference</code></a></td>
+<td><strong><code>GRCh38-2024-A</code></strong> (default)</td>
+<td>10x Genomics Cell Ranger single-cell gene expression reference for the human genome, GRCh38 2024-A build. Reference data only, no executables.</td>
+</tr>
+<tr>
+<td><a href="https://www.cesm.ucar.edu" target="_blank"><code>cesm</code></a></td>
+<td><strong><code>2.1.5</code></strong> (default), <code>2.1.5-BW1850-f19_g17-gnu-openmpi</code>, <code>2.1.5-BWma1850-f19_g17-gnu-openmpi</code>, <code>2.2.2</code>, <code>2.2.2-F2000climo-f19_g17-gnu-openmpi</code></td>
+<td>CESM 2.1.5 - Community Earth System Model</td>
+</tr>
+<tr>
+<td><a href="http://heasarc.gsfc.nasa.gov/fitsio/" target="_blank"><code>cfitsio</code></a></td>
+<td><code>3.490</code>, <strong><code>4.2.0</code></strong> (default)</td>
+<td>CFITSIO is a library of C and Fortran subroutines for reading and writing data files in FITS (Flexible Image Transport System) data format.</td>
+</tr>
+<tr>
+<td><a href="http://clang.llvm.org/" target="_blank"><code>clang</code></a></td>
+<td><strong><code>13.0.0</code></strong> (default)</td>
+<td>C compiler from LLVM project</td>
+</tr>
+<tr>
+<td><a href="http://www.cmake.org" target="_blank"><code>cmake</code></a></td>
+<td><code>3.19</code>, <code>3.26</code>, <code>3.30</code>, <strong><code>4.3.0</code></strong> (default)</td>
+<td>Cross-platform build system.</td>
+</tr>
+<tr>
+<td><a href="https://docs.nvidia.com/cuda/" target="_blank"><code>cuda</code></a></td>
+<td><code>10.2</code>, <code>11.2</code>, <code>11.3</code>, <code>11.5</code>, <strong><code>11.7</code></strong> (default), <code>11.8</code>, <code>12.0</code>, <code>12.1</code>, <code>12.2</code>, <code>12.3</code>, <code>12.4</code>, <code>12.5</code>, <code>12.6</code>, <code>12.8</code>, <code>12.9</code>, <code>13.2</code></td>
+<td>NVIDIA compilers and libraries for GPU programming.</td>
+</tr>
+<tr>
+<td><a href="https://docs.nvidia.com/deeplearning/cudnn/" target="_blank"><code>cudnn</code></a></td>
+<td><code>8.3.1</code>, <strong><code>9.4.0</code></strong> (default), <code>9.20.0</code>, <code>11.2</code></td>
+<td>NVIDIA GPU-accelerated library of deep neural network primitives.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/NVIDIA/cutlass" target="_blank"><code>cutlass</code></a></td>
+<td><strong><code>4.4.2</code></strong> (default)</td>
+<td>CUDA Templates for Linear Algebra Subroutines</td>
+</tr>
+<tr>
+<td><a href="https://sourceforge.net/projects/doxygen" target="_blank"><code>doxygen</code></a></td>
+<td><strong><code>1.13</code></strong> (default)</td>
+<td>Doxygen is a JavaDoc like documentation system for C++, C, Java and IDL.</td>
+</tr>
+<tr>
+<td><a href="http://eigen.tuxfamily.org" target="_blank"><code>eigen</code></a></td>
+<td><strong><code>3.4</code></strong> (default)</td>
+<td>C++ template library for linear algebra: matrices, vectors, numerical solvers, and related algorithms.</td>
+</tr>
+<tr>
+<td><a href="http://www.gnu.org/software/emacs" target="_blank"><code>emacs</code></a></td>
+<td><code>27.2</code>, <strong><code>29.4</code></strong> (default)</td>
+<td>GNU Emacs text editor</td>
+</tr>
+<tr>
+<td><a href="https://modules.readthedocs.io/en/v4.7.1/" target="_blank"><code>envmodule</code></a></td>
+<td><strong><code>4.7.1</code></strong> (default)</td>
+<td>Environment Modules package provides dynamic modification of a user's environment</td>
+</tr>
+<tr>
+<td><a href="http://ffmpeg.org/" target="_blank"><code>ffmpeg</code></a></td>
+<td><code>3</code>, <strong><code>5.1</code></strong> (default)</td>
+<td>A complete, cross-platform solution to record, convert and stream audio and video.</td>
+</tr>
+<tr>
+<td><a href="http://www.fftw.org" target="_blank"><code>fftw3</code></a></td>
+<td><strong><code>3.3.9</code></strong> (default)</td>
+<td>FFTW is a C subroutine library for computing the discrete Fourier transform (DFT) in one or more dimensions, of arbitrary input size, and of both real and complex data (as well as of even/odd data</td>
+</tr>
+<tr>
+<td><a href="https://github.com/westes/flexf" target="_blank"><code>flex</code></a></td>
+<td><code>2.6.1</code>, <strong><code>2.6.4</code></strong> (default)</td>
+<td>Fast lexical analyzer generator</td>
+</tr>
+<tr>
+<td><a href="https://gcc.gnu.org/onlinedocs/" target="_blank"><code>gcc</code></a></td>
+<td><code>4.9.0</code>, <code>7.4.0</code>, <code>10.2.0</code>, <code>12.2.0</code>, <code>13.2.0</code>, <strong><code>15.2.0</code></strong> (default)</td>
+<td>GNU compiler collection (C, C++, Fortran).</td>
+</tr>
+<tr>
+<td><a href="https://gdal.org/" target="_blank"><code>gdal</code></a></td>
+<td><strong><code>2.4</code></strong> (default), <code>3.3.3</code>, <code>3.9.2+gcc-12.2.0</code>, <code>3.11.5+gcc-12.2.0</code>, <code>3.12.1+gcc-12.2.0</code></td>
+<td>Translator library and command-line tools for raster and vector geospatial data formats.</td>
+</tr>
+<tr>
+<td><code>gdb</code></td>
+<td><strong><code>12</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><a href="https://www.gnu.org/savannah-checkouts/gnu/gettext/" target="_blank"><code>gettext</code></a></td>
+<td><strong><code>0.24</code></strong> (default)</td>
+<td>Set of tools that provides a framework to help other GNU packages produce multi-lingual messages</td>
+</tr>
+<tr>
+<td><a href="https://github.com/github/git-lfs/tree/master/docs?utm_source=gitlfs_site&amp;utm_medium=docs_link&amp;utm_campaign=gitlfs" target="_blank"><code>git-lfs</code></a></td>
+<td><strong><code>1.4</code></strong> (default)</td>
+<td>an open source git extension for versioning large files</td>
+</tr>
+<tr>
+<td><code>git-lfs-linux</code></td>
+<td><strong><code>2.9</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><code>glew</code></td>
+<td><strong><code>2.1</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><a href="https://www.gnu.org/software/gsl" target="_blank"><code>gsl</code></a></td>
+<td><code>2.5</code>, <code>2.6</code>, <strong><code>2.7</code></strong> (default)</td>
+<td>The GNU scientific library</td>
+</tr>
+<tr>
+<td><code>gurobi</code></td>
+<td><strong><code>9.1</code></strong> (default), <code>11.0</code>, <code>13.0</code></td>
+<td>optimzation solver</td>
+</tr>
+<tr>
+<td><a href="http://www.hdfgroup.org/HDF5" target="_blank"><code>hdf5</code></a></td>
+<td><code>1.8.16+intelmpi-5.1+intel-16.0</code>, <strong><code>1.12.0</code></strong> (default), <code>1.12.0+intelmpi-2019.up7+intel-19.1.1</code>, <code>1.14.3</code>, <code>1.14.3+nvhpc-23.11</code>, <code>1.14.3+oneapi-2023.1</code>, <code>1.14.4+gcc-12.2.0</code>, <code>2.1.1+oneapi-2025.3</code></td>
+<td>Library and file format to manage, process, and store heterogeneous data.</td>
+</tr>
+<tr>
+<td><code>hdf5-nvhpc</code></td>
+<td><strong><code>1.14.3+nvhpc-23.11</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><a href="https://www.intel.com/content/www/us/en/developer/tools/oneapi/mpi-library.html" target="_blank"><code>intelmpi</code></a></td>
+<td><code>5.1+intel-16.0</code>, <code>2018.up4</code>, <code>2018.up4+intel-18.0.5</code>, <code>2019.up7</code>, <code>2019.up7+intel-19.1.1</code>, <code>2021.5</code>, <strong><code>2021.5+intel-2022.0</code></strong> (default)</td>
+<td>Intel's MPI library, paired with the Intel compilers.</td>
+</tr>
+<tr>
+<td><a href="https://www.oracle.com/java" target="_blank"><code>java</code></a></td>
+<td><code>15.0.2</code>, <code>17.0.10</code>, <code>21.0</code>, <strong><code>25.0.3</code></strong> (default)</td>
+<td>Java programming language and development platform.</td>
+</tr>
+<tr>
+<td><a href="https://julialang.org/" target="_blank"><code>julia</code></a></td>
+<td><code>1.5.3</code>, <code>1.6.2</code>, <code>1.7.3</code>, <strong><code>1.9.0</code></strong> (default), <code>1.10.2</code>, <code>1.12.5</code></td>
+<td>High-performance language for technical and numerical computing.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/casey/just" target="_blank"><code>just</code></a></td>
+<td><strong><code>1.43.0</code></strong> (default)</td>
+<td>just is a command runner</td>
+</tr>
+<tr>
+<td><a href="https://www.artelys.com/solvers/knitro/" target="_blank"><code>knitro</code></a></td>
+<td><strong><code>12.1</code></strong> (default)</td>
+<td>solver for nonliner optimzation</td>
+</tr>
+<tr>
+<td><a href="http://www.netlib.org/lapack" target="_blank"><code>lapack</code></a></td>
+<td><strong><code>3.10.0</code></strong> (default)</td>
+<td>Linear Algebra PACKage</td>
+</tr>
+<tr>
+<td><code>levmar</code></td>
+<td><strong><code>2.6</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><a href="https://github.com/ianlancetaylor/libbacktrace/" target="_blank"><code>libbacktrace</code></a></td>
+<td><strong><code>1.0</code></strong> (default)</td>
+<td>A C library that may be linked into a C/C++ program to produce symbolic backtraces</td>
+</tr>
+<tr>
+<td><a href="http://libevent.org" target="_blank"><code>libevent</code></a></td>
+<td><strong><code>2.1.12</code></strong> (default)</td>
+<td>The libevent API provides a mechanism to execute a callback function when a specific event occurs on a file descriptor or after a timeout has been reached. Furthermore, libevent also support callbacks due to signals or regular timeouts</td>
+</tr>
+<tr>
+<td><a href="https://libgit2.org/" target="_blank"><code>libgit2</code></a></td>
+<td><strong><code>1.9.4</code></strong> (default)</td>
+<td>Portable C library implementing Git core methods; used by R (gert/usethis/devtools), Python (pygit2), and other Git tooling.</td>
+</tr>
+<tr>
+<td><a href="https://libjpeg-turbo.org/" target="_blank"><code>libjpeg-turbo</code></a></td>
+<td><strong><code>3.2.0</code></strong> (default)</td>
+<td>SIMD-accelerated libjpeg-compatible JPEG codec library (provides libjpeg + jpeglib.h).</td>
+</tr>
+<tr>
+<td><code>libmatheval</code></td>
+<td><strong><code>1.1</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><a href="http://libpng.sourceforge.net/index.html" target="_blank"><code>libpng</code></a></td>
+<td><code>1.2</code>, <code>1.5</code>, <strong><code>1.6</code></strong> (default)</td>
+<td>Reference library for supporting the Portable Network Graphics (PNG) format.</td>
+</tr>
+<tr>
+<td><a href="https://libvips.github.io/libvips/" target="_blank"><code>libvips</code></a></td>
+<td><code>8.13.3</code>, <code>8.15.3</code>, <strong><code>8.18.2</code></strong> (default)</td>
+<td>libvips is a fast image processing library with low memory needs.</td>
+</tr>
+<tr>
+<td><a href="https://developers.google.com/speed/webp" target="_blank"><code>libwebp</code></a></td>
+<td><strong><code>1.6.0</code></strong> (default)</td>
+<td>WebP image codec library (libwebp, libwebpmux, libwebpdemux, libsharpyuv).</td>
+</tr>
+<tr>
+<td><code>libxml2</code></td>
+<td><strong><code>2.9</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><a href="http://www.wolfram.com/mathematica/" target="_blank"><code>mathematica</code></a></td>
+<td><strong><code>12.3</code></strong> (default), <code>13.0</code>, <code>13.1</code></td>
+<td>symbolic mathematical software</td>
+</tr>
+<tr>
+<td><a href="https://www.mathworks.com/help/matlab/" target="_blank"><code>matlab</code></a></td>
+<td><code>2020b</code>, <code>2021b</code>, <code>2022a</code>, <code>2022b</code>, <strong><code>2023a</code></strong> (default)</td>
+<td>Numerical computing environment and language for algorithm development and data analysis.</td>
+</tr>
+<tr>
+<td><a href="https://mcmicro.org/overview/" target="_blank"><code>mcmicro</code></a></td>
+<td><strong><code>1</code></strong> (default)</td>
+<td>MCMICRO is used for processing and analyzing multiplexed images</td>
+</tr>
+<tr>
+<td><a href="https://www.intel.com/content/www/us/en/developer/tools/oneapi/onemkl.html" target="_blank"><code>mkl</code></a></td>
+<td><code>2018.up4</code>, <code>2020.up1</code>, <code>2022.0</code>, <strong><code>2023.1</code></strong> (default), <code>2024.2</code>, <code>2025.3</code></td>
+<td>Optimized math library for linear algebra, Fast Fourier Transforms and random number generators</td>
+</tr>
+<tr>
+<td><code>nano</code></td>
+<td><strong><code>8.0</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><a href="https://www.nasm.us/" target="_blank"><code>nasm</code></a></td>
+<td><strong><code>2.16.01</code></strong> (default)</td>
+<td>The Netwide Assembler (NASM) - an x86 assembler</td>
+</tr>
+<tr>
+<td><a href="https://www.nextflow.io/" target="_blank"><code>nextflow</code></a></td>
+<td><strong><code>24.10.6</code></strong> (default)</td>
+<td>Nextflow: Data-driven computational pipeline framework.</td>
+</tr>
+<tr>
+<td><a href="https://ninja-build.org/" target="_blank"><code>ninja</code></a></td>
+<td><strong><code>1.12</code></strong> (default)</td>
+<td>Low-level assambler-like build system</td>
+</tr>
+<tr>
+<td><a href="https://docs.nvidia.com/hpc-sdk/" target="_blank"><code>nvhpc</code></a></td>
+<td><code>20.9</code>, <code>20.11</code>, <code>21.7</code>, <code>22.7</code>, <code>22.11</code>, <code>23.3</code>, <code>23.11</code>, <strong><code>24.1</code></strong> (default), <code>26.1</code></td>
+<td>NVIDIA compilers (nvc, nvc++, nvfortran) with OpenACC, CUDA Fortran and GPU math libraries.</td>
+</tr>
+<tr>
+<td><a href="https://www.intel.com/content/www/us/en/developer/tools/oneapi/hpc-toolkit.html" target="_blank"><code>oneapi</code></a></td>
+<td><code>2023.1</code>, <code>2024.0</code>, <code>2024.2</code>, <code>2025.2</code>, <strong><code>2025.3</code></strong> (default)</td>
+<td>Toolkit for developing HPC applications</td>
+</tr>
+<tr>
+<td><a href="https://rmehta1987.github.io/rcc-vllm/coding/opencode/" target="_blank"><code>opencode</code></a></td>
+<td><strong><code>1.14.41</code></strong> (default)</td>
+<td>Terminal AI coding agent; pair it with an ai-session local model to code over an OpenAI-compatible URL without data leaving the cluster.</td>
+</tr>
+<tr>
+<td><code>opencv</code></td>
+<td><strong><code>4.0</code></strong> (default)</td>
+<td>open-source computer vision library</td>
+</tr>
+<tr>
+<td><a href="https://docs.open-mpi.org/" target="_blank"><code>openmpi</code></a></td>
+<td><code>2.1.5</code>, <code>2.1.6</code>, <code>3.1.3</code>, <code>3.1.4</code>, <code>4.1.0</code>, <code>4.1.1</code>, <code>4.1.2+gcc-7.4.0</code>, <code>4.1.2+gcc-10.2.0</code>, <code>4.1.8</code>, <strong><code>5.0.2</code></strong> (default), <code>5.0.2+gcc-12.2.0</code></td>
+<td>Open-source MPI implementation for parallel applications.</td>
+</tr>
+<tr>
+<td><a href="http://www.open-mpi.org" target="_blank"><code>openmpi-cuda-aware</code></a></td>
+<td><strong><code>4.1.1</code></strong> (default), <code>4.1.2</code>, <code>4.1.2+cuda-12.2</code></td>
+<td>high performance Message Passing Interface library built with CUDA support</td>
+</tr>
+<tr>
+<td><a href="https://www.openssl.org/" target="_blank"><code>openssl</code></a></td>
+<td><code>1.1</code>, <strong><code>3.5.7</code></strong> (default)</td>
+<td>OpenSSL TLS/crypto toolkit and libraries (libssl, libcrypto).</td>
+</tr>
+<tr>
+<td><a href="http://www.pandoc.org" target="_blank"><code>pandoc</code></a></td>
+<td><strong><code>2.17.1.1</code></strong> (default)</td>
+<td>Document converter supporting many markup formats</td>
+</tr>
+<tr>
+<td><code>papi</code></td>
+<td><strong><code>6.0</code></strong> (default)</td>
+<td>software suite for performance analysis and tuning</td>
+</tr>
+<tr>
+<td><a href="https://www.perl.org/" target="_blank"><code>perl</code></a></td>
+<td><code>5.34.0</code>, <strong><code>5.40.2</code></strong> (default)</td>
+<td>high-level, interpreted, general-purpose programming language originally developed for text manipulation</td>
+</tr>
+<tr>
+<td><a href="https://parallel-netcdf.github.io" target="_blank"><code>pnetcdf</code></a></td>
+<td><strong><code>1.12.3</code></strong> (default)</td>
+<td>High-performance parallel I/O library for access format compatibility with Unidata's NetCDF.</td>
+</tr>
+<tr>
+<td><code>protobuf</code></td>
+<td><strong><code>3.6.1</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><a href="https://docs.anaconda.com/" target="_blank"><code>python</code></a></td>
+<td><code>2.7</code>, <code>3.8.0</code>, <code>3.11.5+gcc-13.2.0</code>, <code>3.11.9</code>, <code>3.13.11+gcc-12.2.0</code>, <code>anaconda-2019.03</code>, <code>anaconda-2020.07</code>, <code>anaconda-2020.11</code>, <code>anaconda-2021.05</code>, <strong><code>anaconda-2022.05</code></strong> (default), <code>anaconda-2023.09</code>, <code>anaconda-2024.10</code>, <code>anaconda-2025.12</code>, <code>miniforge3-4.8</code>, <code>miniforge-24.1.2</code>, <code>miniforge-25.3.0</code></td>
+<td>Python with the Anaconda distribution of scientific packages.</td>
+</tr>
+<tr>
+<td><code>qt</code></td>
+<td><strong><code>5.15</code></strong> (default), <code>5.15+gcc-7.4.0</code>, <code>5.15+gcc-10.2.0</code></td>
+<td>Qt5</td>
+</tr>
+<tr>
+<td><a href="https://github.com/stachenov/quazip" target="_blank"><code>quazip</code></a></td>
+<td><strong><code>1.0.0</code></strong> (default)</td>
+<td>QuaZIP is the C++ wrapper for Gilles Vollant's ZIP/UNZIP package (AKA Minizip) using Trolltech's Qt library.</td>
+</tr>
+<tr>
+<td><a href="https://www.r-project.org/" target="_blank"><code>R</code></a></td>
+<td><code>3.6.3</code>, <code>4.0.3</code>, <code>4.1.0</code>, <code>4.2.0</code>, <code>4.2.1</code>, <code>4.2.1-no-openblas</code>, <code>4.2.2</code>, <code>4.2.3</code>, <code>4.3.1</code>, <code>4.3.3</code>, <strong><code>4.4.1</code></strong> (default), <code>4.4.1+oneapi-2024.2.0</code>, <code>4.4.2+gcc-13.2.0</code>, <code>4.5.1</code>, <code>4.5.3</code>, <code>4.6.0</code>, <code>4.6.2</code></td>
+<td>Language and environment for statistical computing and graphics.</td>
+</tr>
+<tr>
+<td><code>rcc</code></td>
+<td><strong><code>default</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><code>rstudio-server</code></td>
+<td><strong><code>2023.12.0+gcc-12.2.0</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><code>ruby</code></td>
+<td><strong><code>2.6</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><a href="https://rubygems.org/" target="_blank"><code>rubygems</code></a></td>
+<td><strong><code>3.4.9</code></strong> (default)</td>
+<td>RubyGems is a package management framework for Ruby.</td>
+</tr>
+<tr>
+<td><a href="https://www.rust-lang.org" target="_blank"><code>rust</code></a></td>
+<td><code>1.92.0</code>, <strong><code>1.97.1</code></strong> (default)</td>
+<td>Rust 1.97.1 — systems programming language (rustc + cargo + clippy + rustfmt + rust-analyzer)</td>
+</tr>
+<tr>
+<td><code>scicomp</code></td>
+<td><strong><code>0.0.1</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><a href="https://git.rcc.uchicago.edu/rcc-staff/vscode-workflow" target="_blank"><code>scode</code></a></td>
+<td><strong><code>latest</code></strong> (default)</td>
+<td>scode - VSCode Job Submission Workflow</td>
+</tr>
+<tr>
+<td><a href="https://sylabs.io/docs/" target="_blank"><code>singularity</code></a></td>
+<td><code>3.7.1</code>, <strong><code>3.9.2</code></strong> (default)</td>
+<td>Application container</td>
+</tr>
+<tr>
+<td><a href="https://pypi.org/project/slurmpast/" target="_blank"><code>slurmpast</code></a></td>
+<td><strong><code>0.9.0</code></strong> (default)</td>
+<td>Post-mortem dashboard for finished Slurm jobs: why they failed, and what to request next time</td>
+</tr>
+<tr>
+<td><code>snakemake</code></td>
+<td><strong><code>8.24.1</code></strong> (default), <code>9.27.0</code></td>
+<td>Snakemake 8.24.1 workflow management system with snakemake-executor-plugin-slurm and snakemake-executor-plugin-cluster-generic for SLURM cluster execution.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/spack" target="_blank"><code>spack</code></a></td>
+<td><strong><code>0.17.0</code></strong> (default), <code>main</code></td>
+<td>package management tool designed to support multiple versions and configurations of software on a wide variety of platforms and environments</td>
+</tr>
+<tr>
+<td><code>spackenv</code></td>
+<td><strong><code>braker-2.1.6-bundle</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><a href="https://www.sublimetext.com/" target="_blank"><code>sublime-text</code></a></td>
+<td><strong><code>3211</code></strong> (default)</td>
+<td>Text Editor</td>
+</tr>
+<tr>
+<td><a href="https://subversion.apache.org" target="_blank"><code>svn</code></a></td>
+<td><strong><code>1.14.5</code></strong> (default)</td>
+<td>Version control</td>
+</tr>
+<tr>
+<td><a href="https://www.cs.uoregon.edu/research/tau/home.php" target="_blank"><code>tau</code></a></td>
+<td><strong><code>2.31</code></strong> (default)</td>
+<td>Profiling and tracing toolkit for performance analysis of parallel programs written in Fortran, C, C++, UPC, Java, Python</td>
+</tr>
+<tr>
+<td><a href="http://savannah.gnu.org/projects/texinfo" target="_blank"><code>texinfo</code></a></td>
+<td><strong><code>6.7</code></strong> (default)</td>
+<td>GNU documentation system</td>
+</tr>
+<tr>
+<td><a href="https://www.tug.org/texlive/doc.html" target="_blank"><code>texlive</code></a></td>
+<td><strong><code>2022</code></strong> (default), <code>2023</code></td>
+<td>TeX typesetting system, including extensions (etex, latex, pdflatex, etc.)</td>
+</tr>
+<tr>
+<td><a href="https://git.rcc.uchicago.edu/runesha/tracey.git" target="_blank"><code>tracey</code></a></td>
+<td><strong><code>1.0.0</code></strong> (default)</td>
+<td>Tracey (Transparent Recording &amp; Automated Capture Engine for reproducibilitY) is a CLI for recording, inspecting, replaying, and packaging reproducible computational workflows.</td>
+</tr>
+<tr>
+<td><code>udunits</code></td>
+<td><strong><code>2.2</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><a href="https://github.com/astral-sh/uv" target="_blank"><code>uv</code></a></td>
+<td><strong><code>latest</code></strong> (default)</td>
+<td>An extremely fast Python package installer and resolver written in Rust (Latest Version)</td>
+</tr>
+<tr>
+<td><a href="http://www.valgrind.org" target="_blank"><code>valgrind</code></a></td>
+<td><strong><code>3.18.1</code></strong> (default)</td>
+<td>Code performance and memory analysis tools</td>
+</tr>
+<tr>
+<td><a href="https://github.com/wxWidgets/wxWidgets" target="_blank"><code>wxwidgets</code></a></td>
+<td><strong><code>3.1.5</code></strong> (default)</td>
+<td>Cross-platform GUI library</td>
+</tr>
+<tr>
+<td><code>xpdf</code></td>
+<td><strong><code>4.05</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><code>zlib</code></td>
+<td><strong><code>1.2</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><a href="https://facebook.github.io/zstd/" target="_blank"><code>zstd</code></a></td>
+<td><strong><code>1.5.6</code></strong> (default)</td>
+<td>Zstandard - Fast real-time compression algorithm</td>
+</tr>
+</tbody>
+</table>
+<h2 id="data-transfer-cloud">Data Transfer &amp; Cloud</h2>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Versions</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://docs.aws.amazon.com/cli/latest/userguide/" target="_blank"><code>awscli</code></a></td>
+<td><strong><code>2.36.35</code></strong> (default)</td>
+<td>AWS Command Line Interface v2 -- move data between Amazon S3 and Midway3, and drive other AWS services</td>
+</tr>
+<tr>
+<td><a href="https://filezilla-project.org/index.php" target="_blank"><code>filezilla</code></a></td>
+<td><strong><code>3.68.1</code></strong> (default)</td>
+<td>FTP client</td>
+</tr>
+<tr>
+<td><a href="https://docs.globus.org/cli/" target="_blank"><code>globus_cli</code></a></td>
+<td><strong><code>3.43.0</code></strong> (default)</td>
+<td>Globus command line interface for third-party data transfer, sharing, timers and flows</td>
+</tr>
+<tr>
+<td><a href="https://globus-compute.readthedocs.io/" target="_blank"><code>globus_compute</code></a></td>
+<td><strong><code>2.31.0</code></strong> (default)</td>
+<td>Globus Compute SDK and Endpoint tools for remote function execution</td>
+</tr>
+<tr>
+<td><a href="https://github.com/rcc-uchicago/skyway/tree/v2.2" target="_blank"><code>skyway</code></a></td>
+<td><code>2.0.0</code>, <code>2.1.0</code>, <strong><code>2.2.0</code></strong> (default)</td>
+<td>flexible tool to burst computing workloads to cloud platforms</td>
+</tr>
+</tbody>
+</table>
+<h2 id="cluster-utilities">Cluster Utilities</h2>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Versions</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://docs.aws.amazon.com/cli/latest/userguide/" target="_blank"><code>awscli</code></a></td>
+<td><strong><code>2.36.35</code></strong> (default)</td>
+<td>AWS Command Line Interface v2 -- move data between Amazon S3 and Midway3, and drive other AWS services</td>
+</tr>
+<tr>
+<td><a href="https://farmanager.com" target="_blank"><code>far</code></a></td>
+<td><strong><code>latest</code></strong> (default)</td>
+<td>FAR2L: Far v2 Linux File Manager</td>
+</tr>
+<tr>
+<td><a href="https://www.mozilla.org/en-US/firefox/" target="_blank"><code>firefox</code></a></td>
+<td><strong><code>latest-esr</code></strong> (default)</td>
+<td>Web Browser</td>
+</tr>
+<tr>
+<td><a href="https://docs.globus.org/cli/" target="_blank"><code>globus_cli</code></a></td>
+<td><strong><code>3.43.0</code></strong> (default)</td>
+<td>Globus command line interface for third-party data transfer, sharing, timers and flows</td>
+</tr>
+<tr>
+<td><code>htop</code></td>
+<td><strong><code>3.0.5</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><a href="https://github.com/soedinglab/MMseqs2" target="_blank"><code>mmseqs2</code></a></td>
+<td><strong><code>15-6f452</code></strong> (default)</td>
+<td>Software suite for searching and clustering huge protein and nucleotide sequence sets.</td>
+</tr>
+<tr>
+<td><a href="https://mosh.org" target="_blank"><code>mosh</code></a></td>
+<td><strong><code>1.3</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><code>parallel</code></td>
+<td><strong><code>latest</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><a href="https://pypi.org/project/rapidu/" target="_blank"><code>rapidu</code></a></td>
+<td><strong><code>0.6.0</code></strong> (default)</td>
+<td>A much faster du that tells you why your quota is full</td>
+</tr>
+<tr>
+<td><code>rcc</code></td>
+<td><strong><code>default</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><a href="https://git.rcc.uchicago.edu/rcc-staff/vscode-workflow" target="_blank"><code>scode</code></a></td>
+<td><strong><code>latest</code></strong> (default)</td>
+<td>scode - VSCode Job Submission Workflow</td>
+</tr>
+<tr>
+<td><code>slurm</code></td>
+<td><strong><code>current</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td><a href="https://github.com/rccUser001/slurm_monitor" target="_blank"><code>slurm_monitor</code></a></td>
+<td><strong><code>1.0</code></strong> (default)</td>
+<td>Per-job resource waste analyzer for Slurm HPC clusters</td>
+</tr>
+<tr>
+<td><a href="https://pypi.org/project/slurmate/" target="_blank"><code>slurmate</code></a></td>
+<td><strong><code>0.8.0</code></strong> (default)</td>
+<td>Interactive TUI wizard for Slurm sbatch scripts, plus read-only cluster queries for AI agents</td>
+</tr>
+<tr>
+<td><a href="https://pypi.org/project/slurmpast/" target="_blank"><code>slurmpast</code></a></td>
+<td><strong><code>0.9.0</code></strong> (default)</td>
+<td>Post-mortem dashboard for finished Slurm jobs: why they failed, and what to request next time</td>
+</tr>
+<tr>
+<td><a href="https://pypi.org/project/slurmwatch/" target="_blank"><code>slurmwatch</code></a></td>
+<td><strong><code>1.2.4</code></strong> (default)</td>
+<td>Live, process-isolated node-local hardware telemetry (CPU/memory/GPU) TUI for active Slurm jobs</td>
+</tr>
+<tr>
+<td><code>snakemake</code></td>
+<td><strong><code>8.24.1</code></strong> (default), <code>9.27.0</code></td>
+<td>Snakemake 8.24.1 workflow management system with snakemake-executor-plugin-slurm and snakemake-executor-plugin-cluster-generic for SLURM cluster execution.</td>
+</tr>
+<tr>
+<td><a href="https://spark.apache.org" target="_blank"><code>spark</code></a></td>
+<td><strong><code>3.3.2</code></strong> (default)</td>
+<td>Apache Spark is a fast and general engine for large-scale data processing.</td>
+</tr>
+<tr>
+<td><a href="https://www.tug.org/texlive/doc.html" target="_blank"><code>texlive</code></a></td>
+<td><strong><code>2022</code></strong> (default), <code>2023</code></td>
+<td>TeX typesetting system, including extensions (etex, latex, pdflatex, etc.)</td>
+</tr>
+<tr>
+<td><a href="https://tiledb.com/" target="_blank"><code>tiledb</code></a></td>
+<td><strong><code>2.26.0+gcc-12.2.0</code></strong> (default)</td>
+<td>TileDB - Multi-dimensional array storage engine for geospatial data</td>
+</tr>
+<tr>
+<td><a href="https://github.com/tmux/tmux" target="_blank"><code>tmux</code></a></td>
+<td><strong><code>3.2a</code></strong> (default)</td>
+<td>tmux is a terminal multiplexer, it enables a number of terminals (or windows) to be accessed and controlled from a single terminal.</td>
+</tr>
+<tr>
+<td><code>utilities</code></td>
+<td><strong><code>1.0.0</code></strong> (default)</td>
+<td>useful scripts for Midway3 users</td>
+</tr>
+<tr>
+<td><code>xpdf</code></td>
+<td><strong><code>4.05</code></strong> (default)</td>
+<td>&nbsp;</td>
+</tr>
+</tbody>
+</table>
+<h2 id="multimedia">Multimedia</h2>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Versions</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://aomedia.googlesource.com/aom/" target="_blank"><code>aom</code></a></td>
+<td><strong><code>3.9.0+gcc-12.2.0</code></strong> (default)</td>
+<td>AOMedia Video 1 (AV1) codec library for VIF image format support</td>
+</tr>
+<tr>
+<td><a href="http://ffmpeg.org/" target="_blank"><code>ffmpeg</code></a></td>
+<td><code>3</code>, <strong><code>5.1</code></strong> (default)</td>
+<td>A complete, cross-platform solution to record, convert and stream audio and video.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/jackaudio/jack2" target="_blank"><code>jack2</code></a></td>
+<td><strong><code>1.9.22</code></strong> (default)</td>
+<td>C++ version of the JACK low-latency audio server for multi-processor machines</td>
+</tr>
+<tr>
+<td><a href="https://www.ece.uvic.ca/~frodo/jasper/" target="_blank"><code>jasper</code></a></td>
+<td><strong><code>1.900.1</code></strong> (default)</td>
+<td>JasPer is a software-based implementation of the codec specified in the JPEG-2000 Part-1 standard (ISO/IEC 15444-1).</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+  
+    
+  
+  
+    
+  
+
+
+  <aside class="md-source-file">
+    
+      
+  <span class="md-source-file__fact">
+    <span class="md-icon" title="Last update">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
+    </span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-timeago" title="December 1, 2026 22:08:18 UTC"><span class="timeago" datetime="2026-12-01T22:08:18+00:00" locale="en"></span></span><span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="December 1, 2026 22:08:18 UTC">2026-12-01</span>
+  </span>
+
+    
+    
+      
+  <span class="md-source-file__fact">
+    <span class="md-icon" title="Created">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M14.47 15.08 11 13V7h1.5v5.25l3.08 1.83c-.41.28-.79.62-1.11 1m-1.39 4.84c-.36.05-.71.08-1.08.08-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8c0 .37-.03.72-.08 1.08.69.1 1.33.32 1.92.64.1-.56.16-1.13.16-1.72 0-5.5-4.5-10-10-10S2 6.5 2 12s4.47 10 10 10c.59 0 1.16-.06 1.72-.16-.32-.59-.54-1.23-.64-1.92M18 15v3h-3v2h3v3h2v-3h3v-2h-3v-3z"/></svg>
+    </span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-timeago" title="December 1, 2026 22:08:18 UTC"><span class="timeago" datetime="2026-12-01T22:08:18+00:00" locale="en"></span></span><span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="December 1, 2026 22:08:18 UTC">2026-12-01</span>
+  </span>
+
+    
+    
+    
+  </aside>
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../" class="md-footer__link md-footer__link--prev" aria-label="Previous: Overview">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Overview
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../module-catalog-midway2/" class="md-footer__link md-footer__link--next" aria-label="Next: Midway2">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Midway2
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["content.code.copy", "navigation.footer", "toc.integrate", "search.suggest", "search.highlight"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../js/timeago.min.js"></script>
+      
+        <script src="../../js/timeago_mkdocs_material.js"></script>
+      
+        <script src="../../stylesheets/gtag.js"></script>
+      
+    
+  </body>
+</html>
