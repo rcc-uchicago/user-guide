@@ -12,7 +12,7 @@ ORCA's academic license requires each user to individually register and accept t
 
 To request access:
 
-1. Register on the [ORCA Forum](https://orcaforum.kofo.mpg.de/app.php/portal){:target='_blank'} and accept the EULA when prompted. You will receive a confirmation email with the subject line "Confirmation ORCA Registration."
+1. Register on the [ORCA Forum](https://orcaforum.kofo.mpg.de/index.php?register/){:target='_blank'} and accept the EULA when prompted. You will receive a confirmation email with the subject line "Confirmation ORCA Registration."
 2. Forward that confirmation email to [help@rcc.uchicago.edu](mailto:help@rcc.uchicago.edu) with your CNetID in the subject line.
 3. RCC will add your account to the ORCA access group. Access is typically granted within one business day.
 
