@@ -25,6 +25,10 @@ There are several NAMD modules on Midway2 and Midway3 that you can check via `mo
     namd/2.14+intel-2022.0+cuda-11.5
     namd/2.14+intel-2022.0+cuda-11.5+multi
     namd/2.14+intel-2022.0+multi
+    namd/3.0.1-multicore
+    namd/3.0.1-multicore-cuda
+    namd/3.0.1-netlrts-smp-cuda
+    namd/3.0.1-verbs-smp-cuda
     namd/3.0b3-multicore-cuda
     namd/3.0b5-netlrts-smp-cuda
     namd/3.0b5-verbs-smp-cuda
@@ -124,7 +128,7 @@ The following script shows how to run NAMD 3.0, which is a single-node, multithr
 #SBATCH --gres=gpu:2          # 2 GPUs per node
 #SBATCH --constraint=v100
 
-module load namd/3.0b3-multicore-cuda
+module load namd/3.0.1-multicore-cuda
 
 # calculate total processes (P) and procs per node (PPN)
 PPN=$(( $SLURM_CPUS_PER_TASK * $SLURM_NTASKS_PER_NODE ))
@@ -148,7 +152,7 @@ The following script shows how to run NAMD 3.0 for a replica exchange simulation
 #SBATCH --gres=gpu:2          # 2 GPUs per node, 1 for each replica
 #SBATCH --constraint=v100
 
-module load namd/3.0b5-netlrts-smp-cuda
+module load namd/3.0.1-netlrts-smp-cuda
 
 # Generate NAMD nodelist
 echo "group main" > nodelist.$SLURM_JOBID

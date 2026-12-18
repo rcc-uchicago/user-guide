@@ -38,13 +38,13 @@ You can start an `sinteractive` session on Midway3 by running this command in yo
 $ sinteractive --partition=caslake --account=pi-drpepper --nodes=1 --ntasks-per-node=8 --mem-per-cpu=16000 --time=00:30:00
 ```
 
-Next, load Gaussian by running this command in your terminal. Substitute `16RevA.03` with whichever version of Gaussian you would like to use. (Remember you can see available versions of Gaussian by running `module avail gaussian` in your terminal.)
+Next, load Gaussian by running this command in your terminal. Substitute `16RevC.02` with whichever version of Gaussian you would like to use. (Remember you can see available versions of Gaussian by running `module avail gaussian` in your terminal.)
 
 ```
-$ module load gaussian/16RevA.03
+$ module load gaussian/16RevC.02
 ```
 
-Now you can run Gaussian with the `g#` command. Match `#` to whatever version of Gaussian you have loaded: `g16` for `16RevA.03`, `g09` for `gaussian09`, etc. For example, this code uses `16RevA.03` to run a file called `your-input.com` and write the results to `your-output.out`:
+Now you can run Gaussian with the `g#` command. Match `#` to whatever version of Gaussian you have loaded: `g16` for `16RevC.02`, `g09` for `gaussian09`, etc. For example, this code uses `16RevC.02` to run a file called `your-input.com` and write the results to `your-output.out`:
 
 ```
 $ g16 < your-input.com > your-output.out
@@ -83,7 +83,7 @@ Here is an example `sbatch` file, `water.sbatch`, that runs `water.com`:
 #SBATCH --mem=16000 # in Megabytes
 #SBATCH --error=example.err 
 
-module load gaussian/16RevA.03
+module load gaussian/16RevC.02
 
 g16 < water.com > $SLURM_JOB_ID.out
 
