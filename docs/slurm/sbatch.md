@@ -288,6 +288,32 @@ or alternatively:
 accounts usage -accounts <account_name> -byjob | grep <user_cnetid>
 ```
 
+### Node failures and automatic job requeue
+
+By default, all batch jobs on Midway are automatically requeued if the compute node they are running on fails (`JobRequeue=1`). The job is restarted from the beginning of your batch script under the same Job ID. Both the failed run and the restarted run are charged separately.
+
+If you would prefer to handle restarts manually, you can disable automatic requeue for a specific job:
+
+```
+#SBATCH --no-requeue
+```
+
+#### Detecting a requeue inside your script
+
+When SLURM automatically requeues a job, it sets the environment variable `SLURM_RESTART_COUNT` to the number of times the job has been requeued (1 for the first requeue, 2 for the second, and so on). You can use this in your batch script to resume from a checkpoint instead of starting from scratch:
+
+```bash
+if [ "${SLURM_RESTART_COUNT:-0}" -gt 0 ]; then
+    echo "Job was requeued (attempt ${SLURM_RESTART_COUNT}). Resuming from checkpoint."
+    # add your checkpoint-restart logic here
+else
+    echo "Fresh start."
+    # add your normal start logic here
+fi
+```
+
+If your workflow does not support checkpointing and you do not want the job to restart automatically on node failure, use `--no-requeue`.
+
 ## Examples
 
 Below are some example submission scripts you can adapt to run your jobs on Midway. See also the materials from the [RCC Slurm workshop](https://github.com/rcc-uchicago/SLURM_WORKSHOP){:target='_blank'} for additional examples. 
