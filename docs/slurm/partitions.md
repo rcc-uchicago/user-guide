@@ -80,6 +80,11 @@ Beagle3 users have access to the Beagle3 partitions in addition to the shared pa
       | `bigmem`    | 1     | 48   | gold-6248r | None  | None     | 1536 GB      | midway3-0318|
       | `amd-hm`    | 1     | 128  | epyc-7702  | None  | None     | 2048 GB      | midway3-0541|
       | `amd`       | 40    | 128  | epyc-7702  | None  | None     | 256 GB       | midway3-0[501-539,549] |
+
+      !!! note "AMD partition — MPI process binding"
+          `amd` and `amd-hm` nodes use NPS4 (8 NUMA domains per node, 16 cores each).
+          MPI binding behavior varies by OpenMPI version on this topology.
+          See [AMD Partition Process Binding](sbatch.md#amd-partition-epyc-7702-process-binding) for version-specific guidance.
       | `gpu`       | 1     | 48   | gold-6248r | 4     | a100     | 384 GB       | midway3-0294|
       | `gpu`       | 5     | 48   | gold-6248r | 4     | v100     | 192 GB       | midway3-[0277-0281] |
       | `gpu`       | 5     | 48   | gold-6248r | 4     | rtx6000  | 192 GB       | midway3-[0282-0286] |

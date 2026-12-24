@@ -566,6 +566,102 @@ sbatch --nodes=2 --ntasks-per-node=28 test.sbatch
     ```
 --->
 
+### AMD Partition (EPYC 7702) — Process Binding
+
+RCC Midway3 `amd` and `amd-hm` nodes use AMD EPYC 7702 processors configured with
+NUMA-per-socket-4 (NPS4). Each node has 2 physical sockets of 64 cores each, subdivided
+into 4 NUMA domains per socket — 8 NUMA domains total, 16 cores per domain. This topology
+affects how MPI processes are assigned to memory, and binding behavior can vary depending
+on the OpenMPI version and the structure of the application.
+
+!!! Note
+    The guidance below reflects empirically-tested behavior on RCC Midway3 AMD nodes
+    as of December 2026 (OpenMPI 4.1.1 and 5.0.2). MPI implementations, BIOS firmware,
+    and application runtime environments continue to evolve; results may differ across
+    configurations. When performance or correctness is critical, we recommend verifying
+    binding with `mpirun --report-bindings` and `numactl --show` for your specific setup.
+
+#### OpenMPI 4.1.1 (recommended for AMD partition)
+
+For jobs with 8 MPI ranks on a single AMD node, the default OpenMPI 4.1.1 binding
+correctly places one rank per NUMA domain. This is consistent with testing on RCC AMD
+nodes where 8 ranks were distributed across all 8 NUMA domains (rank 0 on NUMA 0,
+rank 1 on NUMA 1, through rank 7 on NUMA 7).
+
+```bash
+#!/bin/bash
+#SBATCH --partition=amd
+#SBATCH --nodes=1
+#SBATCH --ntasks=8
+#SBATCH --exclusive
+
+module load openmpi/4.1.1+gcc-10.2.0
+
+ulimit -l unlimited
+
+# UCX: use shared memory for intra-node traffic (avoids IB transport overhead)
+export UCX_TLS=shm,self,rc
+
+n=$SLURM_NTASKS
+mpirun -n $n ./myapp
+```
+
+!!! Warning
+    **Avoid `--bind-to socket` on the AMD partition with OpenMPI 4.x.** When this flag is
+    specified explicitly, OpenMPI uses the physical socket (64 cores) rather than the NUMA
+    domain as the binding unit, placing all 4 ranks on the same socket in the same 64-core
+    memory bandwidth domain and losing NPS4 locality.
+
+#### OpenMPI 5.0.2
+
+Default process placement behavior differs from 4.1.1 on NPS4 nodes. In testing,
+all ranks were placed on the first physical package rather than spread across NUMA
+domains. For jobs on the AMD partition using OpenMPI 5.0.2, explicit binding is
+recommended:
+
+```bash
+#!/bin/bash
+#SBATCH --partition=amd
+#SBATCH --nodes=1
+#SBATCH --ntasks=8
+#SBATCH --exclusive
+
+module load openmpi/5.0.2+gcc-13.2.0
+
+ulimit -l unlimited
+
+export UCX_TLS=shm,self,rc
+
+n=$SLURM_NTASKS
+# Explicit NUMA mapping required for OpenMPI 5.x on NPS4
+mpirun -n $n --map-by NUMA --bind-to NUMA ./myapp
+```
+
+#### UCX Transport Note
+
+RCC AMD nodes have dual InfiniBand HCAs. On NPS4 systems, UCX may select an
+InfiniBand transport for intra-node MPI messages rather than shared memory, which
+can add latency. Setting `UCX_TLS=shm,self,rc` directs UCX to use shared memory
+for intra-node communication and InfiniBand for inter-node traffic:
+
+```bash
+export UCX_TLS=shm,self,rc
+```
+
+This setting is recommended for all MPI jobs on the AMD partition, regardless of
+whether the job spans multiple nodes.
+
+#### Verifying Process Binding
+
+To confirm that ranks are assigned to the expected NUMA domains, add `--report-bindings`
+to your `mpirun` command and optionally call `numactl --show` within each rank:
+
+```bash
+mpirun -n 8 --report-bindings bash -c 'numactl --show | grep -E "^(physcpubind|nodebind)"'
+```
+
+The output should show 8 distinct `nodebind` values (0 through 7) for a correctly-pinned job.
+
 ### Hybrid MPI/OpenMP jobs
 The following simple C source code (`test-hybrid.c`) illustrates a hybrid MPI/OpenMP program you can use to test.
 
